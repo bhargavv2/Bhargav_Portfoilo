@@ -42,7 +42,7 @@ export function ProjectDetailPage() {
 
         {/* Asymmetric 2-Column Hero */}
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.35fr)_minmax(20rem,0.65fr)] gap-8 lg:gap-12 items-center">
-          <SpotlightCard tilt className="rounded-[2rem] aspect-[16/10]">
+          <SpotlightCard className="rounded-[2rem] aspect-[16/10]">
             <img
               src={project.previewImage}
               alt={`${project.title} dashboard preview`}
@@ -182,7 +182,7 @@ export function ProjectDetailPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {project.dashboardGallery.map((shot) => (
-                <SpotlightCard key={shot.image} tilt className="group rounded-3xl">
+                <SpotlightCard key={shot.image} className="group rounded-3xl">
                   <article>
                     <button
                       type="button"

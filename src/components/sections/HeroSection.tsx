@@ -1,8 +1,7 @@
 import { ArrowRight } from 'lucide-react';
-import { GitHubIcon, LinkedInIcon } from '../Icons';
-import { MinimalOrb3D } from '../MinimalOrb3D';
-import { PROFILE } from '../../data/profile';
 import { motion } from 'framer-motion';
+import { GitHubIcon, LinkedInIcon } from '../Icons';
+import { PROFILE } from '../../data/profile';
 
 export function HeroSection() {
   return (
@@ -19,14 +18,6 @@ export function HeroSection() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 bg-[linear-gradient(to_right,#ffffff0a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0a_1px,transparent_1px)] bg-[size:32px_32px] [mask-image:radial-gradient(ellipse_65%_55%_at_50%_38%,#000_55%,transparent_100%)]"
       />
-
-      {/* Ultra-Minimal 3D Sphere & Ring Accent */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 flex items-center justify-center overflow-hidden"
-      >
-        <MinimalOrb3D className="w-[340px] h-[340px] sm:w-[480px] sm:h-[480px] md:w-[560px] md:h-[560px] opacity-85" />
-      </div>
 
       <motion.div
         initial={{ opacity: 0, y: 16 }}

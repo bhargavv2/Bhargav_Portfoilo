@@ -21,7 +21,6 @@ export function ContactSection() {
     <section id="contact" className="cv-section relative overflow-hidden py-28 md:py-32 px-4">
       <div className="container mx-auto max-w-4xl">
         <SpotlightCard
-          tilt
           highlight
           className="rounded-[2rem] p-7 sm:p-10 md:p-14 text-center backdrop-blur-2xl"
         >

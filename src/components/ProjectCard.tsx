@@ -24,7 +24,7 @@ function FeaturedStarBadge({ className = '' }: { className?: string }) {
 export function ProjectCard({ project, variant = 'overlay' }: ProjectCardProps) {
   if (variant === 'archive') {
     return (
-      <SpotlightCard tilt className="group flex flex-col rounded-[1.75rem]">
+      <SpotlightCard className="group flex flex-col rounded-[1.75rem]">
         <article className="flex flex-1 flex-col justify-between h-full">
           <div>
             <Link
@@ -124,7 +124,7 @@ export function ProjectCard({ project, variant = 'overlay' }: ProjectCardProps) 
   }
 
   return (
-    <SpotlightCard tilt className="group rounded-[1.75rem] min-h-[25rem]">
+    <SpotlightCard className="group rounded-[1.75rem] min-h-[25rem]">
       <article className="relative flex flex-col justify-end h-full min-h-[25rem]">
         <img
           src={project.previewImage}

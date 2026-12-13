@@ -38,7 +38,6 @@ export function CertificationsSection() {
               <SpotlightCard
                 key={cert.title}
                 highlight={isHighlighted}
-                tilt
                 className="group rounded-2xl"
               >
                 <article className="flex flex-col justify-between h-full">
