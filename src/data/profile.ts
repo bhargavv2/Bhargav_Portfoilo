@@ -42,17 +42,6 @@ export interface EngineeringPillar {
   iconName: 'shield' | 'cpu' | 'layers';
 }
 
-export interface FeaturedHighlight {
-  slug: string;
-  projectSlug: string;
-  eyebrow: string;
-  title: string;
-  excerpt: string;
-  image: string;
-  githubUrl?: string;
-  tags: string[];
-}
-
 export const PROFILE = {
   name: 'Bhargav Tanguturi',
   handle: 'bhargavtanguturi',
@@ -261,51 +250,5 @@ export const ENGINEERING_PILLARS: EngineeringPillar[] = [
       'Spanning 8086 CPU instruction cycles and OS process schedulers up to Next.js/Django/MERN apps, FastAPI microservices, and multi-region cloud platforms.',
     year: '2025–2026',
     iconName: 'cpu',
-  },
-];
-
-export const FEATURED_HIGHLIGHTS: FeaturedHighlight[] = [
-  {
-    slug: 'costpilot-spotlight',
-    projectSlug: 'costpilot',
-    eyebrow: 'FINOPS & WELL-ARCHITECTED GITOPS',
-    title: 'CostPilot — Multi-Region AWS Cost & Redesign Platform',
-    excerpt:
-      'Scans EC2, EBS, EIP, NAT Gateway, and RDS across all AWS regions into a 6-table PostgreSQL store (16 routes, 42 unit tests) and proposes Bedrock/Gemini Well-Architected PRs.',
-    image: '/dashboards/costpilot-overview.png',
-    githubUrl: 'https://github.com/bhargavv2/CostPilot',
-    tags: ['Terraform', 'Kubernetes', 'Amazon Bedrock', 'Next.js'],
-  },
-  {
-    slug: 'kubeheal-spotlight',
-    projectSlug: 'kubeheal-ai',
-    eyebrow: 'AIOPS & GITOPS HEALING',
-    title: 'KubeHeal AI — Cutting Kubernetes MTTR by 97%',
-    excerpt:
-      'Event-driven K3s watcher that redacts secrets, runs Bedrock RCA on OOMKilled/CrashLoop crashes, enforces 6-layer AST field whitelists, and heals via ArgoCD.',
-    image: '/dashboards/kubeheal-dashboard.png',
-    tags: ['K3s', 'ArgoCD', 'Amazon Bedrock', 'AST Guardrails'],
-  },
-  {
-    slug: 'aws-private-processor-spotlight',
-    projectSlug: 'aws-private-image-processor',
-    eyebrow: 'ZERO-SSH AWS VPC (25 RESOURCES)',
-    title: 'Zero-Trust AWS Image & Document Pipeline',
-    excerpt:
-      'Terraform-provisioned 25-resource private VPC architecture processing 11+ file formats with least-privilege IAM, S3 Gateway Endpoints, and ~60s ASG self-healing.',
-    image: '/previews/aws-private-image-processor.svg',
-    githubUrl: 'https://github.com/bhargavv2/Aws-Private-Image-Processor',
-    tags: ['Terraform', '25 AWS Resources', 'SSM', 'Python boto3'],
-  },
-  {
-    slug: 'emotion-learning-spotlight',
-    projectSlug: 'emotion-aware-learning-assistant',
-    eyebrow: 'DEEP LEARNING (86% ACCURACY) & GENAI',
-    title: 'Emotion-Aware Learning Assistant (BiLSTM + Gemini)',
-    excerpt:
-      'Contributed to a BiLSTM emotion classifier reaching 86% accuracy across 5 emotion classes, paired with a 3-chart Streamlit analytics UI and Gemini study guidance.',
-    image: '/dashboards/emotion-3.png',
-    githubUrl: 'https://github.com/bhargavv2/Emotion-Aware-Learning-Assistant',
-    tags: ['TensorFlow', '86% Accuracy', 'Google Gemini', 'Streamlit'],
   },
 ];

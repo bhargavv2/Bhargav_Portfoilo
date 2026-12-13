@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Award, Briefcase, Code, Cpu, Mail, Menu, Star, X, Zap } from 'lucide-react';
+import { Award, Briefcase, Code, Cpu, Mail, Menu, X, Zap } from 'lucide-react';
 import { GitHubIcon, LinkedInIcon } from './Icons';
 import { PROFILE } from '../data/profile';
 
@@ -187,10 +187,7 @@ export function Navbar() {
             <p className="font-mono text-[0.7rem] tracking-[0.2em] uppercase text-zinc-500 mb-3 px-1">
               @{PROFILE.handle}
             </p>
-            {[
-              ...NAV_ITEMS,
-              { label: 'Featured', to: '/featured', icon: Star },
-            ].map((item) => {
+            {NAV_ITEMS.map((item) => {
               const Icon = item.icon;
               return (
                 <button

@@ -1,9 +1,8 @@
-import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { GitHubIcon, LinkedInIcon } from '../Icons';
 import { MinimalOrb3D } from '../MinimalOrb3D';
 import { PROFILE } from '../../data/profile';
+import { motion } from 'framer-motion';
 
 export function HeroSection() {
   return (
@@ -14,19 +13,19 @@ export function HeroSection() {
       {/* Subtle Radial Glow & Architectural 32px Hairline Grid */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_75%_55%_at_50%_40%,rgba(255,255,255,0.075),transparent_70%)]"
+        className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_75%_55%_at_50%_40%,rgba(255,255,255,0.065),transparent_70%)]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 bg-[linear-gradient(to_right,#ffffff0c_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0c_1px,transparent_1px)] bg-[size:32px_32px] [mask-image:radial-gradient(ellipse_65%_55%_at_50%_38%,#000_55%,transparent_100%)]"
+        className="pointer-events-none absolute inset-0 z-0 bg-[linear-gradient(to_right,#ffffff0a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0a_1px,transparent_1px)] bg-[size:32px_32px] [mask-image:radial-gradient(ellipse_65%_55%_at_50%_38%,#000_55%,transparent_100%)]"
       />
 
-      {/* Minimal 3D Geodesic Wireframe Sculpture */}
+      {/* Ultra-Minimal 3D Sphere & Ring Accent */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 flex items-center justify-center overflow-hidden"
       >
-        <MinimalOrb3D className="w-[340px] h-[340px] sm:w-[480px] sm:h-[480px] md:w-[580px] md:h-[580px] opacity-90" />
+        <MinimalOrb3D className="w-[340px] h-[340px] sm:w-[480px] sm:h-[480px] md:w-[560px] md:h-[560px] opacity-85" />
       </div>
 
       <motion.div
@@ -74,18 +73,11 @@ export function HeroSection() {
             <ArrowRight className="w-4 h-4" />
           </a>
 
-          <Link
-            to="/featured"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/[0.14] bg-black/50 backdrop-blur-md hover:border-white/30 hover:bg-white/[0.06] px-7 py-3 text-sm font-medium text-white transition-all"
-          >
-            <span>Featured Highlights</span>
-          </Link>
-
           <a
             href="#contact"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-medium text-zinc-400 hover:text-white transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/[0.14] bg-black/50 backdrop-blur-md hover:border-white/30 hover:bg-white/[0.06] px-7 py-3 text-sm font-medium text-white transition-all"
           >
-            <span>Contact</span>
+            <span>Contact Me</span>
           </a>
         </div>
 

@@ -16,9 +16,6 @@ const ProjectDetailPage = lazy(() =>
     default: m.ProjectDetailPage,
   })),
 );
-const FeaturedPage = lazy(() =>
-  import('./pages/FeaturedPage').then((m) => ({ default: m.FeaturedPage })),
-);
 
 function ScrollToTopOnRoute() {
   const { pathname } = useLocation();
@@ -58,7 +55,7 @@ export function App() {
                 <Route path="/" element={<HomePage />} />
                 <Route path="/projects" element={<ProjectsPage />} />
                 <Route path="/projects/:slug" element={<ProjectDetailPage />} />
-                <Route path="/featured" element={<FeaturedPage />} />
+                <Route path="/featured" element={<ProjectsPage />} />
                 <Route path="*" element={<HomePage />} />
               </Routes>
             </Suspense>

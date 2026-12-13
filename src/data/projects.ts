@@ -31,6 +31,7 @@ export interface ProjectItem {
   summary: string;
   category: Exclude<ProjectCategory, 'All'>;
   featured: boolean;
+  starred?: boolean;
   year: string;
   githubUrl?: string;
   demoUrl?: string;
@@ -66,6 +67,7 @@ export const PROJECTS: ProjectItem[] = [
       'Multi-tenant AWS cost optimization & Well-Architected GitOps platform featuring a 6-table Dockerized PostgreSQL store (16 routes, 42 unit tests), Claude (Amazon Bedrock) & Gemini redesign analysis, and deterministic Terraform PRs.',
     category: 'Cloud & DevOps',
     featured: true,
+    starred: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/CostPilot',
     demoUrl: 'https://cost-pilot-coral.vercel.app/',
@@ -138,6 +140,7 @@ export const PROJECTS: ProjectItem[] = [
       'AI-assisted GitOps remediation engine engineered under $10 total cloud cost that cuts Kubernetes crash Mean Time to Recovery (MTTR) from ~45–60 minutes down to ~90 seconds.',
     category: 'Cloud & DevOps',
     featured: true,
+    starred: true,
     year: '2026',
     sourceLabel: 'Local Build',
     previewImage: '/dashboards/kubeheal-dashboard.png',
@@ -203,6 +206,7 @@ export const PROJECTS: ProjectItem[] = [
       'Zero-trust AWS cloud pipeline provisioning 25 Terraform resources across a private VPC with least-privilege IAM, automated processing for 11+ file formats, zero public exposure, and ~60-second Auto Scaling recovery.',
     category: 'Cloud & DevOps',
     featured: true,
+    starred: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/Aws-Private-Image-Processor',
     previewImage: '/previews/aws-private-image-processor.svg',
@@ -259,6 +263,7 @@ export const PROJECTS: ProjectItem[] = [
       'Educational AI companion combining a BiLSTM classifier achieving 86% accuracy across 5 emotion classes, Google Gemini personalized study recommendations, and a 3-chart Streamlit analytics dashboard.',
     category: 'AI & ML',
     featured: true,
+    starred: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/Emotion-Aware-Learning-Assistant',
     previewImage: '/dashboards/emotion-3.png',
