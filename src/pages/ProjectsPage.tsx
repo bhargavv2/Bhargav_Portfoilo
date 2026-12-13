@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import { ArrowLeft } from 'lucide-react';
 import { ProjectCard } from '../components/ProjectCard';
 import { PROJECT_CATEGORIES, PROJECTS, type ProjectCategory } from '../data/projects';
@@ -24,9 +25,10 @@ export function ProjectsPage() {
         </Link>
 
         <div className="max-w-3xl">
-          <span className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">
-            PROJECT ARCHIVE
-          </span>
+          <div className="inline-flex items-center gap-2.5 font-mono text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-zinc-500">
+            <span className="h-px w-5 bg-zinc-700" aria-hidden="true" />
+            <span>PROJECT ARCHIVE</span>
+          </div>
           <h1 className="mt-3 text-4xl sm:text-5xl font-bold tracking-tight text-white">
             All projects, with the context behind them.
           </h1>
@@ -45,13 +47,21 @@ export function ProjectsPage() {
                   key={category}
                   type="button"
                   onClick={() => setSelectedCategory(category)}
-                  className={`rounded-full px-4 py-2 text-xs sm:text-sm font-medium transition-all ${
+                  className={`relative rounded-full px-4 py-2 text-xs sm:text-sm font-medium transition-colors ${
                     active
-                      ? 'bg-white text-black'
+                      ? 'text-black'
                       : 'border border-white/10 bg-white/[0.03] text-zinc-400 hover:text-white hover:border-white/25'
                   }`}
                 >
-                  {category}
+                  {active && (
+                    <motion.span
+                      layoutId="project-filter-pill"
+                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                      className="absolute inset-0 rounded-full bg-white"
+                      aria-hidden="true"
+                    />
+                  )}
+                  <span className="relative z-10">{category}</span>
                 </button>
               );
             })}
@@ -63,7 +73,7 @@ export function ProjectsPage() {
         </div>
 
         {/* 3-Column Archive Grid */}
-        <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
           {filteredProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} variant="archive" />
           ))}

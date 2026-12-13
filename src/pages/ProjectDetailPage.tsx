@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight, FolderCode, Maximize2, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, FolderCode, Maximize2 } from 'lucide-react';
 import { GitHubIcon } from '../components/Icons';
+import { ImageLightbox } from '../components/ImageLightbox';
+import { SpotlightCard } from '../components/SpotlightCard';
 import { PROJECTS, type ProjectScreenshot } from '../data/projects';
 
 export function ProjectDetailPage() {
@@ -40,13 +42,13 @@ export function ProjectDetailPage() {
 
         {/* Asymmetric 2-Column Hero */}
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.35fr)_minmax(20rem,0.65fr)] gap-8 lg:gap-12 items-center">
-          <div className="rounded-[2rem] overflow-hidden border border-white/10 bg-zinc-950 aspect-[16/10]">
+          <SpotlightCard tilt className="rounded-[2rem] aspect-[16/10]">
             <img
               src={project.previewImage}
               alt={`${project.title} dashboard preview`}
               className="w-full h-full object-cover object-top"
             />
-          </div>
+          </SpotlightCard>
 
           <div>
             <span className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">
@@ -135,10 +137,7 @@ export function ProjectDetailPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {project.highlights.map((item) => (
-              <div
-                key={item.number}
-                className="p-6 rounded-2xl border border-white/10 bg-white/[0.025]"
-              >
+              <SpotlightCard key={item.number} className="rounded-2xl p-6">
                 <span className="font-mono text-xs font-semibold text-zinc-600">
                   {item.number}
                 </span>
@@ -146,29 +145,28 @@ export function ProjectDetailPage() {
                 <p className="mt-2.5 text-sm leading-6 text-zinc-400">
                   {item.description}
                 </p>
-              </div>
+              </SpotlightCard>
             ))}
           </div>
 
-          {/* Problem Statement & Solution Idea */}
           <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="p-7 rounded-3xl border border-white/10 bg-zinc-950">
+            <SpotlightCard className="rounded-3xl p-7">
               <span className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-zinc-500">
                 PROBLEM STATEMENT
               </span>
               <p className="mt-3 text-sm sm:text-base leading-7 text-zinc-300">
                 {project.problemStatement}
               </p>
-            </div>
+            </SpotlightCard>
 
-            <div className="p-7 rounded-3xl border border-white/10 bg-zinc-950">
+            <SpotlightCard className="rounded-3xl p-7">
               <span className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-zinc-500">
                 THE IDEA
               </span>
               <p className="mt-3 text-sm sm:text-base leading-7 text-zinc-300">
                 {project.solutionIdea}
               </p>
-            </div>
+            </SpotlightCard>
           </div>
         </section>
 
@@ -184,33 +182,34 @@ export function ProjectDetailPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {project.dashboardGallery.map((shot) => (
-                <article
-                  key={shot.image}
-                  className="group rounded-3xl border border-white/10 bg-zinc-950 overflow-hidden hover:border-white/25 transition-all"
-                >
-                  <button
-                    type="button"
-                    onClick={() => setActiveShot(shot)}
-                    aria-label={`Expand ${shot.title}`}
-                    className="relative w-full aspect-[16/10] bg-black overflow-hidden border-b border-white/10 block text-left"
-                  >
-                    <img
-                      src={shot.image}
-                      alt={shot.title}
-                      className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500"
-                    />
-                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/80 backdrop-blur-md px-3 py-1 font-mono text-[0.65rem] text-white">
-                      <Maximize2 className="w-3 h-3" />
-                      <span>Expand</span>
-                    </span>
-                  </button>
-                  <div className="p-6">
-                    <h3 className="text-lg font-bold text-white">{shot.title}</h3>
-                    <p className="mt-2 text-sm leading-6 text-zinc-400">
-                      {shot.caption}
-                    </p>
-                  </div>
-                </article>
+                <SpotlightCard key={shot.image} tilt className="group rounded-3xl">
+                  <article>
+                    <button
+                      type="button"
+                      onClick={() => setActiveShot(shot)}
+                      aria-label={`Expand ${shot.title}`}
+                      className="relative w-full aspect-[16/10] bg-black overflow-hidden border-b border-white/[0.08] block text-left"
+                    >
+                      <img
+                        src={shot.image}
+                        alt={shot.title}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500"
+                      />
+                      <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/80 backdrop-blur-md px-3 py-1 font-mono text-[0.65rem] text-white">
+                        <Maximize2 className="w-3 h-3" />
+                        <span>Expand</span>
+                      </span>
+                    </button>
+                    <div className="p-6">
+                      <h3 className="text-lg font-bold text-white">{shot.title}</h3>
+                      <p className="mt-2 text-sm leading-6 text-zinc-400">
+                        {shot.caption}
+                      </p>
+                    </div>
+                  </article>
+                </SpotlightCard>
               ))}
             </div>
           </section>
@@ -224,10 +223,7 @@ export function ProjectDetailPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {project.techGroups.map((group) => (
-              <div
-                key={group.category}
-                className="p-6 rounded-2xl border border-white/10 bg-white/[0.025]"
-              >
+              <SpotlightCard key={group.category} className="rounded-2xl p-6">
                 <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-zinc-400 mb-4">
                   {group.category}
                 </h3>
@@ -241,7 +237,7 @@ export function ProjectDetailPage() {
                     </span>
                   ))}
                 </div>
-              </div>
+              </SpotlightCard>
             ))}
           </div>
         </section>
@@ -253,15 +249,17 @@ export function ProjectDetailPage() {
           </h2>
           <div className="space-y-3">
             {project.architecture.map((line, i) => (
-              <div
+              <SpotlightCard
                 key={line}
-                className="flex items-start gap-4 p-5 rounded-2xl border border-white/10 bg-zinc-950"
+                className="flex items-start gap-4 p-5 rounded-2xl"
               >
-                <span className="font-mono text-xs font-semibold text-zinc-500 mt-1">
-                  ↳ 0{i + 1}
-                </span>
-                <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">{line}</p>
-              </div>
+                <div className="flex items-start gap-4">
+                  <span className="font-mono text-xs font-semibold text-zinc-500 mt-1">
+                    ↳ 0{i + 1}
+                  </span>
+                  <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">{line}</p>
+                </div>
+              </SpotlightCard>
             ))}
           </div>
         </section>
@@ -273,52 +271,25 @@ export function ProjectDetailPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {project.workflow.map((step, index) => (
-              <div
-                key={step}
-                className="p-5 rounded-2xl border border-white/10 bg-white/[0.025] flex items-start gap-4"
-              >
-                <span className="font-mono text-sm font-semibold text-zinc-500">
-                  0{index + 1}
-                </span>
-                <p className="text-sm leading-6 text-zinc-300">{step}</p>
-              </div>
+              <SpotlightCard key={step} className="p-5 rounded-2xl">
+                <div className="flex items-start gap-4">
+                  <span className="font-mono text-sm font-semibold text-zinc-500">
+                    0{index + 1}
+                  </span>
+                  <p className="text-sm leading-6 text-zinc-300">{step}</p>
+                </div>
+              </SpotlightCard>
             ))}
           </div>
         </section>
       </div>
 
       {activeShot && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label={activeShot.title}
-          onClick={() => setActiveShot(null)}
-          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-8"
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative max-w-5xl w-full rounded-2xl border border-white/15 bg-zinc-950 p-3 sm:p-4 shadow-2xl"
-          >
-            <div className="flex items-center justify-between gap-4 pb-3 px-1">
-              <p className="font-mono text-xs sm:text-sm text-zinc-200 truncate">
-                {activeShot.title}
-              </p>
-              <button
-                type="button"
-                onClick={() => setActiveShot(null)}
-                aria-label="Close dashboard preview"
-                className="p-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/15 text-white transition-colors"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-            <img
-              src={activeShot.image}
-              alt={activeShot.title}
-              className="w-full max-h-[80vh] object-contain rounded-xl bg-black"
-            />
-          </div>
-        </div>
+        <ImageLightbox
+          title={activeShot.title}
+          src={activeShot.image}
+          onClose={() => setActiveShot(null)}
+        />
       )}
     </main>
   );

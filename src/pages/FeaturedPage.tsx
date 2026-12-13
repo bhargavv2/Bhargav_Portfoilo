@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { GitHubIcon } from '../components/Icons';
+import { SpotlightCard } from '../components/SpotlightCard';
 import { FEATURED_HIGHLIGHTS } from '../data/profile';
 
 export function FeaturedPage() {
@@ -16,7 +17,7 @@ export function FeaturedPage() {
         </Link>
 
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <span className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">
+          <span className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-zinc-500">
             SPOTLIGHTS
           </span>
           <h1 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight gradient-text">
@@ -29,67 +30,68 @@ export function FeaturedPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {FEATURED_HIGHLIGHTS.map((item) => (
-            <article
-              key={item.slug}
-              className="group rounded-3xl border border-white/10 bg-zinc-950 overflow-hidden hover:border-white/25 transition-all flex flex-col justify-between"
-            >
-              <div>
-                <Link
-                  to={`/projects/${item.projectSlug}`}
-                  className="relative aspect-[16/9] block overflow-hidden bg-black border-b border-white/5"
-                >
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className="w-full h-full object-cover opacity-85 group-hover:scale-105 group-hover:opacity-100 transition-all duration-500"
-                  />
-                </Link>
+            <SpotlightCard key={item.slug} tilt className="group rounded-3xl">
+              <article className="flex flex-col justify-between h-full">
+                <div>
+                  <Link
+                    to={`/projects/${item.projectSlug}`}
+                    className="relative aspect-[16/9] block overflow-hidden bg-black border-b border-white/[0.06]"
+                  >
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover object-top opacity-85 group-hover:scale-[1.03] group-hover:opacity-100 transition-all duration-500"
+                    />
+                  </Link>
 
-                <div className="p-7">
-                  <span className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-zinc-500">
-                    {item.eyebrow}
-                  </span>
-                  <h2 className="mt-2 font-mono text-xl font-semibold text-white">
-                    {item.title}
-                  </h2>
-                  <p className="mt-3 text-sm leading-6 text-zinc-400">
-                    {item.excerpt}
-                  </p>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {item.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 text-xs text-zinc-300"
-                      >
-                        {tag}
-                      </span>
-                    ))}
+                  <div className="p-7">
+                    <span className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-zinc-500">
+                      {item.eyebrow}
+                    </span>
+                    <h2 className="mt-2 font-mono text-xl font-semibold text-white">
+                      {item.title}
+                    </h2>
+                    <p className="mt-3 text-sm leading-6 text-zinc-400">
+                      {item.excerpt}
+                    </p>
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      {item.tags.map((tag) => (
+                        <span
+                          key={tag}
+                          className="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 text-xs text-zinc-300"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div className="px-7 py-5 border-t border-white/5 flex items-center justify-between gap-4">
-                <Link
-                  to={`/projects/${item.projectSlug}`}
-                  className="inline-flex items-center gap-2 text-sm font-medium text-white hover:text-zinc-300 transition-colors"
-                >
-                  <span>Explore Case Study</span>
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
-
-                {item.githubUrl && (
-                  <a
-                    href={item.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] hover:border-white/25 px-4 py-1.5 text-xs font-mono text-zinc-300 hover:text-white transition-all"
+                <div className="px-7 py-5 border-t border-white/[0.06] flex items-center justify-between gap-4">
+                  <Link
+                    to={`/projects/${item.projectSlug}`}
+                    className="inline-flex items-center gap-2 text-sm font-medium text-white hover:text-zinc-300 transition-colors"
                   >
-                    <GitHubIcon className="w-3.5 h-3.5" />
-                    <span>GitHub</span>
-                  </a>
-                )}
-              </div>
-            </article>
+                    <span>Explore Case Study</span>
+                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  </Link>
+
+                  {item.githubUrl && (
+                    <a
+                      href={item.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] hover:border-white/25 px-4 py-1.5 text-xs font-mono text-zinc-300 hover:text-white transition-all"
+                    >
+                      <GitHubIcon className="w-3.5 h-3.5" />
+                      <span>GitHub</span>
+                    </a>
+                  )}
+                </div>
+              </article>
+            </SpotlightCard>
           ))}
         </div>
       </div>

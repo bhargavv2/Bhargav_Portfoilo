@@ -6,15 +6,15 @@ export function TechMarquee() {
   return (
     <section
       aria-label="Core Technologies"
-      className="py-10 border-y border-white/5 bg-black/50 backdrop-blur-sm overflow-hidden"
+      className="py-9 border-y border-white/[0.06] bg-black/40 backdrop-blur-sm overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
     >
       <div className="animate-marquee flex items-center gap-12 whitespace-nowrap">
         {items.map((tech, idx) => (
           <div key={`${tech}-${idx}`} className="flex items-center gap-12">
-            <span className="text-xl md:text-2xl font-mono text-zinc-500 font-medium hover:text-zinc-200 transition-colors">
+            <span className="text-lg md:text-xl font-mono text-zinc-500 font-medium hover:text-zinc-200 transition-colors">
               {tech}
             </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-zinc-700" aria-hidden="true" />
+            <span className="w-1 h-1 rounded-full bg-zinc-700" aria-hidden="true" />
           </div>
         ))}
       </div>

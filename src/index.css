@@ -5,17 +5,20 @@
 @layer base {
   :root {
     color-scheme: dark;
-    background-color: #050505;
+    background-color: #030304;
     color: #ffffff;
   }
 
   html {
-    background-color: #050505;
+    background-color: #030304;
     scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   body {
-    background-color: #050505;
+    background-color: #030304;
     color: #ffffff;
     font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
     overflow-x: hidden;
@@ -27,34 +30,48 @@
 }
 
 .gradient-text {
-  @apply bg-gradient-to-r from-white via-[#a1a1aa] to-[#52525b] bg-clip-text text-transparent;
+  @apply bg-gradient-to-b from-white via-zinc-200 to-zinc-500 bg-clip-text text-transparent;
 }
 
+/* Smooth GPU-composited marquee */
 @keyframes marquee {
   0% {
-    transform: translateX(0%);
+    transform: translate3d(0%, 0, 0);
   }
   100% {
-    transform: translateX(-50%);
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marquee 32s linear infinite;
+  will-change: transform;
+  animation: marquee 36s linear infinite;
 }
 
 .animate-marquee:hover {
   animation-play-state: paused;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+/* Subtle section deferment for off-screen layout performance */
+.cv-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
+}
+
 /* Custom sleek dark scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #050505;
+  background: #030304;
 }
 ::-webkit-scrollbar-thumb {
   background: #27272a;

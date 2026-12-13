@@ -1,99 +1,103 @@
 import { useEffect, useRef } from 'react';
 
-interface Particle {
+interface StarMote {
   x: number;
   y: number;
   vx: number;
   vy: number;
   r: number;
+  alpha: number;
 }
 
+/**
+ * Ultra-lightweight ambient background canvas.
+ * Pauses automatically when tab is hidden or when prefers-reduced-motion is active.
+ */
 export function AmbientCanvas() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas.getContext('2d', { alpha: true });
     if (!ctx) return;
 
-    let animationId = 0;
-    let width = (canvas.width = window.innerWidth);
-    let height = (canvas.height = window.innerHeight);
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
-    const count = Math.min(55, Math.floor((width * height) / 28000));
-    const particles: Particle[] = Array.from({ length: count }, () => ({
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+    let animationId = 0;
+
+    const setCanvasSize = () => {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      canvas.style.width = `${width}px`;
+      canvas.style.height = `${height}px`;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+
+    setCanvasSize();
+
+    const count = Math.min(28, Math.max(14, Math.floor((width * height) / 52000)));
+    const motes: StarMote[] = Array.from({ length: count }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.35,
-      vy: (Math.random() - 0.5) * 0.35,
-      r: Math.random() * 1.5 + 0.6,
+      vx: (Math.random() - 0.5) * 0.22,
+      vy: (Math.random() - 0.5) * 0.22,
+      r: Math.random() * 1.25 + 0.45,
+      alpha: Math.random() * 0.32 + 0.12,
     }));
 
-    const mouse = { x: -9999, y: -9999 };
-    const onMove = (e: MouseEvent) => {
-      mouse.x = e.clientX;
-      mouse.y = e.clientY;
-    };
-    const onResize = () => {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    };
-
-    window.addEventListener('mousemove', onMove, { passive: true });
-    window.addEventListener('resize', onResize, { passive: true });
-
-    const draw = () => {
+    const renderFrame = (advance: boolean) => {
       ctx.clearRect(0, 0, width, height);
 
-      for (let i = 0; i < particles.length; i++) {
-        const p = particles[i];
-        p.x += p.vx;
-        p.y += p.vy;
-
-        if (p.x < 0 || p.x > width) p.vx *= -1;
-        if (p.y < 0 || p.y > height) p.vy *= -1;
-
+      for (let i = 0; i < motes.length; i++) {
+        const m = motes[i];
+        if (advance) {
+          m.x += m.vx;
+          m.y += m.vy;
+          if (m.x < 0) m.x = width;
+          else if (m.x > width) m.x = 0;
+          if (m.y < 0) m.y = height;
+          else if (m.y > height) m.y = 0;
+        }
         ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
+        ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 255, 255, ${m.alpha})`;
         ctx.fill();
-
-        const dxm = p.x - mouse.x;
-        const dym = p.y - mouse.y;
-        const distM = Math.hypot(dxm, dym);
-        if (distM < 150) {
-          ctx.beginPath();
-          ctx.moveTo(p.x, p.y);
-          ctx.lineTo(mouse.x, mouse.y);
-          ctx.strokeStyle = `rgba(255, 255, 255, ${(1 - distM / 150) * 0.18})`;
-          ctx.lineWidth = 0.75;
-          ctx.stroke();
-        }
-
-        for (let j = i + 1; j < particles.length; j++) {
-          const q = particles[j];
-          const dist = Math.hypot(p.x - q.x, p.y - q.y);
-          if (dist < 130) {
-            ctx.beginPath();
-            ctx.moveTo(p.x, p.y);
-            ctx.lineTo(q.x, q.y);
-            ctx.strokeStyle = `rgba(255, 255, 255, ${(1 - dist / 130) * 0.12})`;
-            ctx.lineWidth = 0.6;
-            ctx.stroke();
-          }
-        }
       }
-
-      animationId = requestAnimationFrame(draw);
     };
 
-    draw();
+    if (prefersReduced) {
+      renderFrame(false);
+      return;
+    }
+
+    const tick = () => {
+      if (!document.hidden) {
+        renderFrame(true);
+      }
+      animationId = requestAnimationFrame(tick);
+    };
+
+    const onVisibility = () => {
+      if (!document.hidden) {
+        cancelAnimationFrame(animationId);
+        animationId = requestAnimationFrame(tick);
+      }
+    };
+
+    window.addEventListener('resize', setCanvasSize, { passive: true });
+    document.addEventListener('visibilitychange', onVisibility);
+    animationId = requestAnimationFrame(tick);
 
     return () => {
       cancelAnimationFrame(animationId);
-      window.removeEventListener('mousemove', onMove);
-      window.removeEventListener('resize', onResize);
+      window.removeEventListener('resize', setCanvasSize);
+      document.removeEventListener('visibilitychange', onVisibility);
     };
   }, []);
 
@@ -101,7 +105,7 @@ export function AmbientCanvas() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className="fixed top-0 left-0 w-full h-full -z-10 opacity-30 pointer-events-none"
+      className="fixed inset-0 z-0 opacity-50 pointer-events-none"
     />
   );
 }
