@@ -108,7 +108,7 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     organization: 'CostPilot • KubeHeal AI • AWS Private Image Pipeline',
     subline: 'Terraform • AWS • Kubernetes (K3s) • ArgoCD • Bedrock',
     summary:
-      'Built CostPilot (multi-region AWS cost scanner with 6 PostgreSQL tables, 16 routes, and 42 unit tests), KubeHeal AI (~90s Kubernetes GitOps healing), and a 25-resource Zero-SSH AWS private VPC pipeline (~60s recovery).',
+      'Built CostPilot (multi-region AWS scanner, Gemini AI Improvement Chatbot with scope guard & LRU cache, AES-256-GCM/RBAC security, 16 routes, and 56 tests), KubeHeal AI (~90s Kubernetes GitOps healing), and a 25-resource Zero-SSH AWS private VPC pipeline (~60s recovery).',
   },
   {
     period: 'Jun 2026',

@@ -60,11 +60,11 @@ export const PROJECTS: ProjectItem[] = [
     slug: 'costpilot',
     title: 'CostPilot',
     eyebrow: 'AUTONOMOUS CLOUD FINOPS',
-    tagline: 'Multi-region AWS cost optimization & Well-Architected GitOps platform',
+    tagline: 'Multi-region AWS FinOps, Well-Architected GitOps & Gemini AI Advisor platform',
     description:
-      'Multi-tenant platform scanning EC2, EBS, EIP, NAT Gateway, and RDS across all AWS regions, proposing Bedrock/Gemini Well-Architected Terraform PRs backed by 42 unit tests.',
+      'Multi-region AWS cost scanner with a Gemini-powered AWS Improvement Chatbot, Well-Architected Terraform PRs, AES-256-GCM/RBAC security, and 56 automated tests.',
     summary:
-      'Multi-tenant AWS cost optimization & Well-Architected GitOps platform featuring a 6-table Dockerized PostgreSQL store (16 routes, 42 unit tests), Claude (Amazon Bedrock) & Gemini redesign analysis, and deterministic Terraform PRs.',
+      'Multi-tenant AWS cost optimization & Well-Architected GitOps platform featuring a Google Gemini Free + rules-based AWS Improvement Chatbot (/api/chat with 500-entry LRU cache & scope guard), 6-table PostgreSQL store across 16 Next.js routes (8 UI, 8 API), AES-256-GCM/RBAC/DDoS hardening, HPA scaling (3–50 pods), and 56 automated tests.',
     category: 'Cloud & DevOps',
     featured: true,
     starred: true,
@@ -80,53 +80,59 @@ export const PROJECTS: ProjectItem[] = [
         image: '/dashboards/costpilot-overview.png',
       },
       {
+        title: 'AWS Improvement AI Chatbot (Gemini Free + Smart Rules)',
+        caption:
+          'Streaming ChatGPT-style advisor drawer (/api/chat) backed by Google Gemini Free API + deterministic rules engine, 500-entry LRU cache, Clear Chat, scope guard, and live secret redaction.',
+        image: '/dashboards/costpilot-chatbot.png',
+      },
+      {
         title: 'AWS Well-Architected & Trusted Advisor Redesign',
         caption:
           'Evaluates Cost, Performance, Reliability, and Security upgrades (-58.5% spend reduction, 96/100 Well-Architected Score) with Terraform PR generation.',
         image: '/dashboards/costpilot-architecture.png',
       },
     ],
-    badges: ['Terraform', 'Kubernetes', 'Amazon Bedrock', 'Next.js', 'PostgreSQL'],
+    badges: ['Terraform', 'Kubernetes', 'Gemini AI Chatbot', 'Amazon Bedrock', 'Next.js', 'PostgreSQL'],
     highlights: [
       {
         number: '01',
-        title: 'All-Region Multi-Tenant Scanner',
+        title: 'AWS Improvement AI Chatbot',
         description:
-          'Scans EC2, EBS, Elastic IP, NAT Gateway, and RDS across all AWS regions to detect idle and unattached resources.',
+          'Streaming ChatGPT-style advisor (/api/chat) powered by Google Gemini Free API + deterministic rules engine, 500-entry LRU cache, scope guard, and live secret redaction.',
       },
       {
         number: '02',
-        title: 'Well-Architected AI & Guardrails',
+        title: 'Well-Architected AI & GitOps Guardrails',
         description:
-          'Claude (Bedrock) and Gemini propose fixes & Well-Architected redesigns (Cost, Performance, Reliability, Security) validated in code before opening Terraform PRs.',
+          'Scans EC2, EBS, EIP, NAT Gateway, and RDS across AWS regions; Claude (Bedrock) & Gemini propose redesigns while deterministic HCL fixers open validated Terraform PRs.',
       },
       {
         number: '03',
-        title: 'Tested 6-Table PostgreSQL Backend',
+        title: '10k-User Security & 56 Automated Tests',
         description:
-          'Dockerized 6-table PostgreSQL schema with Azure Data Studio reporting, 16 routes, and 42 automated unit tests.',
+          'AES-256-GCM Role ARN encryption, NextAuth 8h JWT + RBAC, sliding-window DDoS limiter, Kubernetes HPA (3–50 pods), encrypted DR backups, and 56 Python + TS tests.',
       },
     ],
     problemStatement:
-      'Multi-region AWS accounts accumulate idle EC2, EBS, EIP, NAT Gateway, and RDS waste while letting an LLM directly mutate or apply Terraform poses severe operational risk.',
+      'Multi-region AWS accounts accumulate idle EC2, EBS, EIP, NAT Gateway, and RDS waste, while engineering teams need instant cloud-cost guidance without leaking account secrets or letting LLMs run destructive CLI deletions.',
     solutionIdea:
-      'Enforce deterministic guardrails: Claude (Bedrock) and Gemini analyze telemetry and propose Well-Architected redesigns, deterministic code opens validated Terraform PRs, and terraform apply runs only after human merge.',
+      'Pair a strict-scoped Gemini + rules-engine AI Advisor chatbot and Bedrock Well-Architected analyzer with deterministic Terraform PR validation, AES-256-GCM/RBAC security, and DDoS rate limiting — terraform apply executes strictly post-merge.',
     techGroups: [
-      { category: 'Cloud & IaC', items: ['Terraform 1.5+', 'AWS (EC2, EBS, EIP, NAT, RDS)', 'GitHub Actions OIDC'] },
-      { category: 'AI & Agent', items: ['Python 3.11', 'Amazon Bedrock (Claude)', 'Google Gemini API', '42 Unit Tests'] },
-      { category: 'Dashboard & Data', items: ['Next.js 14', 'TypeScript', 'PostgreSQL (6 Tables)', 'Docker & Azure Data Studio'] },
+      { category: 'Cloud & Infra', items: ['Terraform 1.5+', 'AWS (EC2, EBS, EIP, NAT, RDS)', 'Kubernetes HPA (3–50 pods)', 'GitHub Actions OIDC'] },
+      { category: 'AI & Chatbot', items: ['Google Gemini Free API', 'Amazon Bedrock (Claude)', 'Scope Guard & 500-LRU Cache', '56 Tests (Python + TS)'] },
+      { category: 'Web, DB & Security', items: ['Next.js 14 (16 Routes)', 'PostgreSQL (6 Tables)', 'AES-256-GCM / scrypt / RBAC', 'Sliding-Window DDoS Limiter'] },
     ],
     architecture: [
-      'Multi-Region Scanner: Read-only Boto3 sweep across EC2, EBS, EIP, NAT Gateway, and RDS.',
-      'Database & API: 6-table Dockerized PostgreSQL database powering 16 API/UI routes and Azure Data Studio reporting.',
-      'Well-Architected AI Engine: Claude (Bedrock) + Gemini generate Cost, Performance, Reliability, and Security recommendations.',
-      'Deterministic GitOps PRs: Guardrail-checked HCL edits open a PR; terraform apply runs strictly post-human-merge.',
+      'Multi-Region Scanner & 6-Table PostgreSQL: Read-only Boto3 sweep feeding 6 normalized PostgreSQL tables (accounts, scans, findings, recommendations, well_architected_reviews, audit_log) across 16 Next.js routes.',
+      'AWS Improvement AI Chatbot (/api/chat): Streaming ChatGPT-style advisor backed by Google Gemini Free API (gemini-2.5-flash / 2.0-flash), 10-intent deterministic rules fallback, 500-entry LRU cache, and Clear Chat.',
+      'Defense-in-Depth & 10k-User Scale: AES-256-GCM Role ARN encryption, salted scrypt + 8h HttpOnly JWT RBAC, SQLi/SSRF guards, sliding-window DDoS rate limiter, Kubernetes HPA (3–50 pods), and encrypted pg_dump DR scripts.',
+      'Deterministic GitOps PRs: Bedrock & Gemini analyze telemetry while Python Regex/AST fixers validate HCL edits with terraform fmt/validate/plan; apply runs strictly post-human-merge.',
     ],
     workflow: [
-      'CronJob scans AWS resources and inserts waste findings into PostgreSQL.',
-      'Agent masks sensitive identifiers and queries Bedrock for delete/resize/ignore verdict.',
-      'Deterministic guardrail checks protected tags and applies HCL edit + terraform validate.',
-      'Agent opens PR with rollback notes; human merges and GitHub Actions executes terraform apply.',
+      'Kubernetes CronJobs scan multi-region AWS resources and persist masked telemetry into PostgreSQL.',
+      'Users query the AWS Improvement Chatbot for EC2/EBS/RDS savings or expansion architecture; the scope guard and redactor mask ARNs, keys, IPs, and URIs before calling Gemini or rules fallback.',
+      'Deterministic safety guardrails check protected=true locks, CPU thresholds, and forbidden resource prefixes before editing HCL and running terraform validate.',
+      'Agent opens a human-reviewed Terraform PR with rollback notes; merging triggers GitHub Actions terraform apply and updates PostgreSQL audit logs.',
     ],
   },
   {
