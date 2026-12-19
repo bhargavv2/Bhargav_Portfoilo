@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#d4d4d8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#18181b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#060607"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <circle cx="960" cy="140" r="220" fill="#d4d4d8" fill-opacity="0.06"/>
+  <circle cx="220" cy="610" r="190" fill="#ffffff" fill-opacity="0.025"/>
+
+  <rect x="64" y="48" width="1072" height="620" rx="26" fill="#09090b" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="64" y1="98" x2="1136" y2="98" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="100" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="122" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="144" cy="73" r="6" fill="#3f3f46"/>
+  <text x="176" y="78" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">BATHSAFE // AWS SERVERLESS &amp; CO SAFETY PLATFORM</text>
+  <rect x="64" y="48" width="1072" height="1" fill="url(#shine)"/>
+
+  <rect x="100" y="128" width="620" height="498" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">ZERO-PHONE CLOUD SAFETY ARCHITECTURE</text>
+  <text x="124" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">68 Terraform Resources • EN / HI / TE React 19 PWA • Alexa + Watch</text>
+
+  <rect x="130" y="212" width="560" height="190" rx="16" fill="#050505" stroke="#ffffff" stroke-opacity="0.12" stroke-dasharray="6 4"/>
+  <text x="152" y="244" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">SERVERLESS EDGE &amp; EVENTBRIDGE TIMERS (ap-southeast-2)</text>
+
+  <rect x="152" y="266" width="248" height="110" rx="12" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="172" y="300" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">AWS Lambda ARM64</text>
+  <text x="172" y="328" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="13">API GW v2 + EventBridge</text>
+  <text x="172" y="352" fill="#4ade80" font-family="JetBrains Mono, monospace" font-size="12">4,436 req/sec • 0 failed</text>
+
+  <rect x="432" y="266" width="236" height="110" rx="12" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="452" y="300" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">DynamoDB + KMS CMK</text>
+  <text x="452" y="328" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="13">4 tables • 0 Scans • PITR</text>
+  <text x="452" y="352" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12">AES-256-GCM DEK Cache</text>
+
+  <rect x="130" y="428" width="560" height="168" rx="16" fill="#050505" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="152" y="464" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">IOT EDGE &amp; MULTI-CHANNEL ESCALATION</text>
+  <rect x="152" y="492" width="163" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="233.5" y="513" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">ESP32 / Uno CO</text>
+  <rect x="318" y="492" width="163" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="399.5" y="513" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Pi USB Gateway</text>
+  <rect x="484" y="492" width="163" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="565.5" y="513" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Polly / Twilio / Push</text>
+  <text x="152" y="564" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="13">CO &gt;= 70 ppm instant bypass • Single-use /ack/:token</text>
+
+  <rect x="748" y="128" width="352" height="236" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="772" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">FINOPS OPTIMIZATION</text>
+  <text x="772" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">1,000 Elders (~30k Baths/mo)</text>
+  <text x="772" y="242" fill="#ffffff" font-family="Inter, sans-serif" font-size="42" font-weight="700">$8.25 / mo</text>
+  <text x="772" y="286" fill="#4ade80" font-family="JetBrains Mono, monospace" font-size="14">95% cost cut vs $163.50 naive</text>
+  <text x="772" y="320" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="13">RPO &lt; 1s (PITR) • RTO &lt; 15m</text>
+
+  <rect x="748" y="390" width="352" height="236" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="772" y="426" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">SENSORS &amp; VERIFICATION</text>
+  <text x="772" y="456" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">PIR • Ultrasonic • Sound • DHT11</text>
+  <text x="772" y="494" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="14">11 Backend Vitest Checks</text>
+  <text x="772" y="528" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="14">5 Raspberry Pi Bridge Tests</text>
+  <text x="772" y="564" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="13">CloudFront HTTP/3 + WAFv2</text>
+</svg>

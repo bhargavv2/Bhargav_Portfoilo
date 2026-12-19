@@ -29,6 +29,10 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 |---|---|
 | ![KubeHeal AI Dashboard](public/dashboards/kubeheal-dashboard.png) | ![Emotion-Aware Analytics](public/dashboards/emotion-3.png) |
 
+| BathSafe — Serverless & Hardware Safety | ScarTrace — Multi-Agent Quality Console |
+|---|---|
+| ![BathSafe Architecture](public/dashboards/bathsafe-aws-architecture.png) | ![ScarTrace Console](public/dashboards/scartrace-console.png) |
+
 ---
 
 ## Tech Stack & Routes
@@ -43,17 +47,19 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 | Route | Page Component | Purpose |
 |---|---|---|
 | `/` | `HomePage` | Hero, Tech Marquee, Experience Timeline, Selected Projects (`★ Featured`), Technical Skills, Education, Certifications, and Contact |
-| `/projects` | `ProjectsPage` | Filterable archive across all 13 projects (`All`, `Cloud & DevOps`, `AI & ML`, `Full Stack`, `Systems & DB`) |
+| `/projects` | `ProjectsPage` | Filterable archive across all 15 projects (`All`, `Cloud & DevOps`, `AI & ML`, `Full Stack`, `Systems & DB`) |
 | `/projects/:slug` | `ProjectDetailPage` | Architecture breakdown, problem/solution summary, workflow steps, tech stack, and interactive dashboard gallery |
 | `/featured` | `ProjectsPage` | Alias to the project showcase view |
 
 ---
 
-## Projects Showcased (`13` Projects)
+## Projects Showcased (`15` Projects)
 
 | Project | Category | Summary | Links |
 |---|---|---|---|
-| **CostPilot** ★ | Cloud & DevOps | Multi-region AWS FinOps scanner, Gemini Free + rules-engine AWS Improvement AI Chatbot (`/api/chat`, scope guard, 500-entry LRU cache), Well-Architected Terraform PRs, AES-256-GCM/RBAC/DDoS hardening, HPA scaling, and 56 tests | [Repo](https://github.com/bhargavv2/CostPilot) · [Live Demo](https://cost-pilot-coral.vercel.app/) |
+| **CostPilot** ★ | Cloud & DevOps | Multi-region AWS FinOps scanner, Go `hclwrite` AST + `moved{}` refactor, pre-PR `k6` P99 latency gate, 90d VPC/CloudTrail/Route53 dependency graph, Gemini Free + rules AWS Improvement AI Chatbot (`/api/chat`, 500-entry LRU cache), and 67 tests | [Repo](https://github.com/bhargavv2/CostPilot) · [Live Demo](https://cost-pilot-coral.vercel.app/) |
+| **BathSafe** ★ | Cloud & DevOps | 68-resource AWS Serverless Terraform platform (`$8.25/mo` for 1,000 elders — 95% cost cut) with React 19 EN/HI/TE Web Push PWA, EventBridge timers, DynamoDB + KMS, ESP32/Uno CO & motion sensors, Raspberry Pi USB gateway, and `4,436 req/sec` load benchmark | [Repo](https://github.com/bhargavv2/bathsafe) |
+| **ScarTrace** ★ | AI & ML | Autonomous semiconductor supply-chain risk & quality engine pairing FastAPI + Next.js 14, Hindsight Cloud 3-hop memory, UCI SECOM (590-sensor) & NASA IGBT telemetry drift scoring, SQLite temporal policy gates, contextual bandit Q-learning, Groq LLMs, and `25/25` benchmark accuracy | [Repo](https://github.com/Scartrace/scartrace) · [Live Demo](https://scartrace.vercel.app) |
 | **KubeHeal AI** ★ | Cloud & DevOps | Self-healing K3s remediation in ~90s via real-time crash watcher, PII/secret redaction, Amazon Bedrock diagnostics, 6-layer AST guardrails, and ArgoCD GitOps PRs | Local Build (`/projects/kubeheal-ai`) |
 | **AWS Private Image Processor** ★ | Cloud & DevOps | 25-resource zero-SSH private Terraform VPC processing 11+ file formats with S3 Gateway Endpoints, SSM Session Manager, and ~60s ASG self-healing | [Repo](https://github.com/bhargavv2/Aws-Private-Image-Processor) |
 | **Emotion-Aware Learning Assistant** ★ | AI & ML | 86%-accuracy TensorFlow BiLSTM emotion classifier across 5 emotions paired with Google Gemini adaptive study coaching and a 3-chart Streamlit analytics UI | [Repo](https://github.com/bhargavv2/Emotion-Aware-Learning-Assistant) |
@@ -62,7 +68,7 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 | **CPU Instruction Cycle Simulator** | Systems & DB | Discrete T0–T5 fetch-decode-execute-store micro-operation simulator built in 8086 Assembly & Python | Local Build (`/projects/cpu-cycle-simulator`) |
 | **TaskFlow API** | Full Stack | FastAPI task management REST service with JWT authentication, password hashing, RBAC, and SQLAlchemy ORM | [Repo](https://github.com/bhargavv2/Taskmanager) |
 | **Real Estate Property System** | Full Stack | Java 17 & MS SQL Server role-based property platform with PBKDF2-HMAC-SHA256 auth and prepared-statement DAOs | [Repo](https://github.com/bhargavv2/Real-Estate-Project) |
-| **EliteVideo DBMS** | Systems & DB | Normalized 6-table relational SQL schema with overdue calculation, late-fee joins, and financial analytics queries | [Repo](https://github.com/bhargavv2/dbms) |
+| **EliteVideo DBMS** | Systems & DB | Normalized 6-table relational SQL schema with overdue calculation, late-fee joins, and financial analytics queries | [Repo](https://github.com/bhargavv2/EliteVideo) |
 | **IPL Statistic Analyzer** | AI & ML | Python analytics suite computing cricket player performance metrics and head-to-head team/match comparisons | [Repo](https://github.com/bhargavv2/IPL-STATISTIC-ANALYZER) |
 | **C Simulation Suite** | Systems & DB | Discrete-state modeling and deterministic algorithmic simulation modules written in modular C | [Repo](https://github.com/bhargavv2/simulation) |
 | **C Systems Lab (`project.ccc`)** | Systems & DB | Core C systems programming exercises covering pointers, dynamic memory management, and procedural design | [Repo](https://github.com/bhargavv2/project.ccc) |
@@ -103,7 +109,7 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 ├── public/
 │   ├── aws-saa-badge.png                # Credly AWS Certified Solutions Architect badge
 │   ├── certs/                           # Visible certificate scans (AWS SAA, Meta, SmartBridge, INTI)
-│   ├── dashboards/                      # Real project dashboard screenshots (CostPilot, KubeHeal AI, Emotion AI)
+│   ├── dashboards/                      # Real project dashboard screenshots & diagrams (CostPilot, BathSafe, ScarTrace, KubeHeal AI, Emotion AI)
 │   └── previews/                        # Crisp monochrome vector architecture diagrams for projects
 └── src/
     ├── App.tsx                          # BrowserRouter, lazy routes, MotionConfig, global shell
@@ -111,7 +117,7 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
     ├── main.tsx                         # React root mount
     ├── data/
     │   ├── profile.ts                   # Personal profile, 6-stage timeline, skills, education, certifications
-    │   └── projects.ts                  # Full catalog of 13 projects with architecture, workflow, & galleries
+    │   └── projects.ts                  # Full catalog of 15 projects with architecture, workflow, & galleries
     ├── pages/
     │   ├── HomePage.tsx                 # Main landing page assembling all 8 sections
     │   ├── ProjectsPage.tsx             # Category-filterable portfolio archive

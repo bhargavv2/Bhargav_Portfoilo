@@ -62,9 +62,9 @@ export const PROJECTS: ProjectItem[] = [
     eyebrow: 'AUTONOMOUS CLOUD FINOPS',
     tagline: 'Multi-region AWS FinOps, Well-Architected GitOps & Gemini AI Advisor platform',
     description:
-      'Multi-region AWS cost scanner with a Gemini-powered AWS Improvement Chatbot, Well-Architected Terraform PRs, AES-256-GCM/RBAC security, and 56 automated tests.',
+      'Multi-region AWS cost scanner with Go hclwrite AST + moved{} refactoring, pre-PR k6 P99 gating, 90d dependency graph, Gemini AI Chatbot, and 67 automated tests.',
     summary:
-      'Multi-tenant AWS cost optimization & Well-Architected GitOps platform featuring a Google Gemini Free + rules-based AWS Improvement Chatbot (/api/chat with 500-entry LRU cache & scope guard), 6-table PostgreSQL store across 16 Next.js routes (8 UI, 8 API), AES-256-GCM/RBAC/DDoS hardening, HPA scaling (3–50 pods), and 56 automated tests.',
+      'Multi-tenant AWS cost optimization & Well-Architected GitOps platform featuring a Google Gemini Free + rules AWS Improvement Chatbot (/api/chat, 500-entry LRU cache), Go hclwrite AST & moved{} refactorer, pre-PR k6 P99 latency gate, 90-day VPC/CloudTrail/Route53 dependency graph, 6-table PostgreSQL across 16 Next.js routes, and 67 automated tests.',
     category: 'Cloud & DevOps',
     featured: true,
     starred: true,
@@ -92,47 +92,192 @@ export const PROJECTS: ProjectItem[] = [
         image: '/dashboards/costpilot-architecture.png',
       },
     ],
-    badges: ['Terraform', 'Kubernetes', 'Gemini AI Chatbot', 'Amazon Bedrock', 'Next.js', 'PostgreSQL'],
+    badges: ['Terraform', 'Go AST & k6', 'Gemini AI Chatbot', 'Amazon Bedrock', 'Next.js', 'PostgreSQL'],
     highlights: [
       {
         number: '01',
-        title: 'AWS Improvement AI Chatbot',
+        title: 'Go HCL AST Refactor & Pre-PR k6 P99 Gate',
         description:
-          'Streaming ChatGPT-style advisor (/api/chat) powered by Google Gemini Free API + deterministic rules engine, 500-entry LRU cache, scope guard, and live secret redaction.',
+          'Go hclwrite mutates nested module attributes cleanly with deduplicated moved{} blocks, while an ephemeral Terraform + Grafana k6 harness aborts any resize PR degrading P99 > 5%.',
       },
       {
         number: '02',
-        title: 'Well-Architected AI & GitOps Guardrails',
+        title: 'AWS Improvement AI Chatbot & 90d Graph',
         description:
-          'Scans EC2, EBS, EIP, NAT Gateway, and RDS across AWS regions; Claude (Bedrock) & Gemini propose redesigns while deterministic HCL fixers open validated Terraform PRs.',
+          'Streaming Gemini Free + rules chatbot (/api/chat, 500-LRU cache) plus 90-day VPC/CloudTrail/Route53 dependency proofs blocking warm-standby/cron deletions and Cross-AZ/NAT traps.',
       },
       {
         number: '03',
-        title: '10k-User Security & 56 Automated Tests',
+        title: '10k-User Security & 67 Automated Tests',
         description:
-          'AES-256-GCM Role ARN encryption, NextAuth 8h JWT + RBAC, sliding-window DDoS limiter, Kubernetes HPA (3–50 pods), encrypted DR backups, and 56 Python + TS tests.',
+          'AES-256-GCM Role ARN encryption, NextAuth 8h JWT + RBAC, sliding-window DDoS limiter, Kubernetes HPA (3–50 pods), encrypted DR backups, and 67 Python + Go + TS tests.',
       },
     ],
     problemStatement:
-      'Multi-region AWS accounts accumulate idle EC2, EBS, EIP, NAT Gateway, and RDS waste, while engineering teams need instant cloud-cost guidance without leaking account secrets or letting LLMs run destructive CLI deletions.',
+      'Multi-region AWS accounts accumulate idle EC2, EBS, EIP, NAT Gateway, and RDS waste as well as Cross-AZ/NAT egress traps, while letting LLMs directly rewrite HCL or downsize latency-sensitive tiers risks state destruction and outages.',
     solutionIdea:
-      'Pair a strict-scoped Gemini + rules-engine AI Advisor chatbot and Bedrock Well-Architected analyzer with deterministic Terraform PR validation, AES-256-GCM/RBAC security, and DDoS rate limiting — terraform apply executes strictly post-merge.',
+      'Combine a Gemini + Bedrock AI layer and 90-day dependency graph with a deterministic Go hclwrite AST + moved{} refactorer, pre-PR ephemeral k6 P99 verification, and AES-256-GCM/RBAC security — terraform apply executes strictly post-merge.',
     techGroups: [
-      { category: 'Cloud & Infra', items: ['Terraform 1.5+', 'AWS (EC2, EBS, EIP, NAT, RDS)', 'Kubernetes HPA (3–50 pods)', 'GitHub Actions OIDC'] },
-      { category: 'AI & Chatbot', items: ['Google Gemini Free API', 'Amazon Bedrock (Claude)', 'Scope Guard & 500-LRU Cache', '56 Tests (Python + TS)'] },
+      { category: 'Cloud, Go & Load', items: ['Terraform 1.5+', 'Go hclwrite AST (moved{})', 'Grafana k6 P99 Harness', 'Kubernetes HPA (3–50 pods)'] },
+      { category: 'AI, Chatbot & Graph', items: ['Google Gemini Free API', 'Amazon Bedrock (Claude)', '90d Dependency Graph', '67 Tests (Py + Go + TS)'] },
       { category: 'Web, DB & Security', items: ['Next.js 14 (16 Routes)', 'PostgreSQL (6 Tables)', 'AES-256-GCM / scrypt / RBAC', 'Sliding-Window DDoS Limiter'] },
     ],
     architecture: [
-      'Multi-Region Scanner & 6-Table PostgreSQL: Read-only Boto3 sweep feeding 6 normalized PostgreSQL tables (accounts, scans, findings, recommendations, well_architected_reviews, audit_log) across 16 Next.js routes.',
-      'AWS Improvement AI Chatbot (/api/chat): Streaming ChatGPT-style advisor backed by Google Gemini Free API (gemini-2.5-flash / 2.0-flash), 10-intent deterministic rules fallback, 500-entry LRU cache, and Clear Chat.',
-      'Defense-in-Depth & 10k-User Scale: AES-256-GCM Role ARN encryption, salted scrypt + 8h HttpOnly JWT RBAC, SQLi/SSRF guards, sliding-window DDoS rate limiter, Kubernetes HPA (3–50 pods), and encrypted pg_dump DR scripts.',
-      'Deterministic GitOps PRs: Bedrock & Gemini analyze telemetry while Python Regex/AST fixers validate HCL edits with terraform fmt/validate/plan; apply runs strictly post-human-merge.',
+      'Multi-Region Scanner & Adversarial Benchmark: Read-only Boto3 sweep (AssumeRole ExternalId) + Cross-AZ & NAT Gateway S3 egress trap detectors feeding 6 PostgreSQL tables across 16 Next.js routes.',
+      '90-Day Dependency Graph & Chatbot (/api/chat): Pre-LLM DeletionProof blocks warm-standby DBs and monthly batch nodes; Gemini Free + rules chatbot answers FinOps questions with 500-entry LRU caching.',
+      'Go hclwrite AST + Pre-PR k6 P99 Gate: Mutates nested .tf attributes cleanly with moved{} blocks and replays traffic against ephemeral staging to abort PRs if P99 regresses > 5%.',
+      'Defense-in-Depth & 10k-User Scale: AES-256-GCM Role ARN encryption, salted scrypt + 8h HttpOnly JWT RBAC, DDoS rate limiting, Kubernetes HPA (3–50 pods), and encrypted pg_dump DR scripts.',
     ],
     workflow: [
-      'Kubernetes CronJobs scan multi-region AWS resources and persist masked telemetry into PostgreSQL.',
-      'Users query the AWS Improvement Chatbot for EC2/EBS/RDS savings or expansion architecture; the scope guard and redactor mask ARNs, keys, IPs, and URIs before calling Gemini or rules fallback.',
-      'Deterministic safety guardrails check protected=true locks, CPU thresholds, and forbidden resource prefixes before editing HCL and running terraform validate.',
+      'Scanner sweeps multi-region AWS resources, detects Cross-AZ/NAT traps, and builds 90-day VPC/CloudTrail/Route53 dependency proofs before querying Bedrock/Gemini.',
+      'Users query the AWS Improvement Chatbot while the scope guard and redactor mask ARNs, keys, IPs, and URIs before Gemini or deterministic fallback.',
+      'Go hclwrite AST mutates target HCL blocks with moved{} safety and spins up ephemeral Terraform + k6 staging to enforce P99 <= +5%.',
       'Agent opens a human-reviewed Terraform PR with rollback notes; merging triggers GitHub Actions terraform apply and updates PostgreSQL audit logs.',
+    ],
+  },
+  {
+    slug: 'bathsafe',
+    title: 'BathSafe',
+    eyebrow: 'AWS SERVERLESS & IOT SAFETY',
+    tagline: 'Zero-phone elder bathroom safety check-in, CO hazard override & AWS alerting platform',
+    description:
+      '68-resource AWS Serverless Terraform platform ($8.25/mo for 1,000 elders — 95% cost cut) with React 19 EN/HI/TE PWA, EventBridge timers, ESP32/Uno CO & motion sensors, and KMS encryption.',
+    summary:
+      'Zero-phone, elder-accessible bathroom safety & carbon monoxide (CO) hazard monitoring platform combining a 68-resource AWS Serverless stack (ap-southeast-2), React 19 Web Push PWA (English/Hindi/Telugu), ESP32/Arduino Uno sensors & Raspberry Pi USB gateway, tested at 4,436 req/sec across 1,000 concurrent users.',
+    category: 'Cloud & DevOps',
+    featured: true,
+    starred: true,
+    year: '2026',
+    githubUrl: 'https://github.com/bhargavv2/bathsafe',
+    previewImage: '/previews/bathsafe.svg',
+    dashboardGallery: [
+      {
+        title: 'AWS Serverless Cloud & Hardware Architecture',
+        caption:
+          '68 Terraform resources in ap-southeast-2: CloudFront HTTP/3 + WAFv2, HTTP API v2 + Cognito, ARM64 Lambda, 4 DynamoDB tables, KMS CMK DEK cache, EventBridge Scheduler, and IoT Core SQL filter ($8.25/mo for 1,000 elders).',
+        image: '/dashboards/bathsafe-aws-architecture.png',
+      },
+      {
+        title: 'End-to-End Safety Check-In & Escalation Workflow',
+        caption:
+          'Deterministic server-side state machine with hands-free door/CO arming, single-use SHA-256 /ack/:token links (6h TTL), priority contact escalation, and CO >= 70 ppm instant bypass.',
+        image: '/dashboards/bathsafe-safety-workflow.png',
+      },
+      {
+        title: 'Arduino Uno, ESP32 & Raspberry Pi Hardware Prototype',
+        caption:
+          'Physical sensor bench integrating PIR motion, HC-SR04 ultrasonic occupancy, DHT11 climate, sound threshold, CO sensing, buzzer/LED indicators, and HMAC-signed Raspberry Pi USB gateway.',
+        image: '/dashboards/bathsafe-hardware.webp',
+      },
+    ],
+    badges: ['AWS Serverless', 'Terraform (68 Res)', 'React 19 PWA', 'DynamoDB & KMS', 'ESP32 / IoT'],
+    highlights: [
+      {
+        number: '01',
+        title: '68-Resource AWS Stack & 95% Cost Cut',
+        description:
+          'S3 + CloudFront (HTTP/3, WAFv2), HTTP API v2 + Cognito, ARM64 Node 22 Lambda, EventBridge Scheduler, and 0-scan DynamoDB ($8.25/mo vs $163.50/mo naive).',
+      },
+      {
+        number: '02',
+        title: 'Zero-Phone Sensors & Trilingual Alerts',
+        description:
+          'CO detector (>=70 ppm instant bypass), PIR/ultrasonic auto-start/exit, Alexa & BLE watch triggers, plus EN/HI/TE alerts via Gmail/SESv2, Twilio/SNS SMS, Polly Voice, and VAPID Push.',
+      },
+      {
+        number: '03',
+        title: 'KMS Crypto & 4,436 req/sec Load Tested',
+        description:
+          'AES-256-GCM DEK envelope encryption, HMAC blind indexes, RPO < 1s (35-day PITR), 11/11 backend + 5/5 Pi tests, and 1,000 concurrent users (3,000 reqs, 0 failed).',
+      },
+    ],
+    problemStatement:
+      'Elders and solo bathers rarely carry phones into bathrooms, leaving falls, unconsciousness, or carbon monoxide buildup undetected until too late.',
+    solutionIdea:
+      'Run deterministic EventBridge cloud countdowns triggered hands-free by door/motion/CO hardware, Alexa, or BLE watch, escalating with KMS-encrypted PII across Email, SMS, Polly voice calls, and VAPID Web Push.',
+    techGroups: [
+      { category: 'AWS & Security', items: ['Terraform (68 Resources)', 'Lambda ARM64 (Node 22)', 'DynamoDB (0 Scans) + KMS CMK', 'EventBridge + WAFv2 + Cognito'] },
+      { category: 'PWA & Alerting', items: ['React 19 + TypeScript + Vite', 'EN/HI/TE PWA + VAPID Push', 'Amazon Polly / Translate / SESv2', 'Twilio SMS & Voice / Alexa'] },
+      { category: 'IoT & Verification', items: ['ESP32 WiFi & Arduino Uno', 'Raspberry Pi USB Gateway', 'Vitest (11/11) & Pi Unittest (5/5)', '4,436 req/s Load Benchmark'] },
+    ],
+    architecture: [
+      'Edge & Auth: CloudFront HTTP/3 + WAFv2 (500 req/5m/IP, OWASP/SQLi rules) in front of API Gateway HTTP v2 with native Cognito JWT authorizer and cached OAuth token verification.',
+      'Serverless Compute & Timers: Right-sized ARM64 Lambda functions + one-shot EventBridge Scheduler timers with DeleteSchedule pruning and encrypted SQS DLQ.',
+      'Encrypted Zero-Scan Storage: 4 DynamoDB tables (users, contacts, sessions, alerts) with 35-day PITR, KMS CMK annual rotation, AES-256-GCM DEK cache, and HMAC-SHA256 blind indexes.',
+      'Hardware & Multi-Channel Dispatch: AWS IoT Core SQL filter (ppm >= 70) + signed HMAC Uno/Pi/ESP32 heartbeats routing to Email, SMS, Polly voice calls, and /ack/:token links.',
+    ],
+    workflow: [
+      'Entry sensor, BLE watch, Alexa, or 1-tap PWA arms a cloud EventBridge safety timer hands-free.',
+      'Exiting arms confirmation/auto-close cleanly; any CO >= 70 ppm or high-temp signal bypasses timers immediately to CoAlarm.',
+      'At 00:00, in-app EN/HI/TE sirens sound alongside Email, SMS, and Lock-Screen Push notifications.',
+      'If grace expires, priority contacts receive sequential voice calls, SMS, and 2-step SHA-256 /ack/:token links before optional 112 fallback.',
+    ],
+  },
+  {
+    slug: 'scartrace',
+    title: 'ScarTrace',
+    eyebrow: 'MULTI-AGENT AI & QUALITY INTELLIGENCE',
+    tagline: 'Autonomous semiconductor supply-chain risk & multi-hop memory intelligence',
+    description:
+      'Multi-agent quality engine pairing Hindsight Cloud 3-hop memory, UCI SECOM (590-sensor) drift scoring, SQLite temporal policy gates, Q-learning bandits, and Groq LLMs (25/25 benchmark accuracy).',
+    summary:
+      'Autonomous supply-chain quality & risk intelligence platform built with FastAPI + Next.js 14 (15 pytest tests), Hindsight Cloud multi-hop persistent memory, real UCI SECOM (1,567 rows, 590 sensors) & NASA IGBT aging telemetry, SQLite temporal policy gates, contextual bandit Q-learning, and a 5-agent Band AI mesh.',
+    category: 'AI & ML',
+    featured: true,
+    starred: true,
+    year: '2026',
+    githubUrl: 'https://github.com/Scartrace/scartrace',
+    demoUrl: 'https://scartrace.vercel.app',
+    previewImage: '/dashboards/scartrace-console.png',
+    dashboardGallery: [
+      {
+        title: 'ScarTrace Inspection Console & Guided Workflow',
+        caption:
+          'Live Next.js 14 console on Vercel with auto-detected PDF/CSV Certificate-of-Conformance upload, 3-tier inspection depth, 3-hop supplier trace, and 25/25 benchmark validation.',
+        image: '/dashboards/scartrace-console.png',
+      },
+    ],
+    badges: ['FastAPI & Next.js 14', 'Hindsight Memory', 'Groq LLMs', 'Q-Learning', 'UCI SECOM'],
+    highlights: [
+      {
+        number: '01',
+        title: '25/25 Counterfactual Benchmark Accuracy',
+        description:
+          'Catches 20/20 risky semiconductor shipments missed by stateless baseline checks (100% recall) and approves 5/5 clean suppliers with zero false holds.',
+      },
+      {
+        number: '02',
+        title: '3-Hop Memory, Policy Gate & Q-Learning',
+        description:
+          'Resolves Vendor -> Parent Group -> Factory Line genealogy in Hindsight Cloud, enforces SQLite temporal policies, and updates strategy weights atomically.',
+      },
+      {
+        number: '03',
+        title: 'Real Wafer Telemetry & 5-Agent Mesh',
+        description:
+          'Scores UCI SECOM (1,567 rows, 590 sensors) & NASA IGBT drift alongside Groq dual models (gpt-oss-120b -> qwen3-32b), PII redaction, and 15 pytest checks.',
+      },
+    ],
+    problemStatement:
+      'Stateless quality checks miss hidden sub-tier factory links, superseded policy rules, and gradual wafer telemetry drift inside Certificate-of-Conformance PDFs.',
+    solutionIdea:
+      'Pair Hindsight Cloud multi-hop memory and real UCI SECOM/NASA telemetry drift scoring with deterministic SQLite temporal policy gates, atomic Q-learning feedback, and a 5-agent verification pipeline.',
+    techGroups: [
+      { category: 'AI, Memory & Policy', items: ['Hindsight Cloud (retain/recall)', 'Groq (gpt-oss-120b / qwen3-32b)', 'Contextual Bandit Q-Learning', 'SQLite Temporal Policy Gate'] },
+      { category: 'Telemetry & Safety', items: ['UCI SECOM (1,567×590)', 'NASA PCoE IGBT Dataset', 'PyPDF CoC Redaction', '5-Agent Band AI Mesh'] },
+      { category: 'Backend & Console', items: ['Python FastAPI', 'Pytest (15 Tests)', 'Next.js 14 & TypeScript', 'Vercel Serverless Engine'] },
+    ],
+    architecture: [
+      'Ingestion & Redaction Engine: FastAPI + PyPDF parses shipment CoC PDFs/CSVs while Memory Defense strips PII and credentials before memory recall.',
+      'Multi-Hop Memory & Temporal Gate: Hindsight Cloud traces 3-hop supplier ownership to underlying factory lines while SQLite enforces non-waivable active policies.',
+      'Telemetry & Dual-Model Reasoning: Scores UCI SECOM 590-sensor drift & NASA IGBT profiles, routed to Groq dual models with safe REVIEW escalation if upstream is unavailable.',
+      'Contextual Bandit & 5-Agent Mesh: Atomic SQLite Q-learning adjusts follow-up inspection checks while 5 specialist Band AI agents coordinate @mention handoffs.',
+    ],
+    workflow: [
+      'Upload or select a shipment CoC PDF/CSV and choose Light, Normal, or Deep inspection depth.',
+      'System resolves 3-hop supplier genealogy via Hindsight Cloud and checks active SQLite temporal safety rules.',
+      'UCI SECOM / IGBT drift scorer and 5-agent reasoning evaluate counterfactual risks against Memory OFF vs. Memory ON.',
+      'Quality engineer records final sign-off and +1/-1 outcome feedback to update bandit Q-scores and Hindsight Knowledge Pages.',
     ],
   },
   {
@@ -510,7 +655,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Backend task management service built with FastAPI, Pydantic validation, hashed credentials, JWT bearer auth, and SQLAlchemy ORM supporting both SQLite and PostgreSQL.',
     category: 'Full Stack',
-    featured: false,
+    featured: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/Taskmanager',
     previewImage: '/previews/taskflow-api.svg',
@@ -620,7 +765,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Systems & DB',
     featured: false,
     year: '2026',
-    githubUrl: 'https://github.com/bhargavv2/dbms',
+    githubUrl: 'https://github.com/bhargavv2/EliteVideo',
     previewImage: '/previews/elitevideo-dbms.svg',
     badges: ['SQL', 'Relational Schema', 'Joins & Aggregations'],
     highlights: [

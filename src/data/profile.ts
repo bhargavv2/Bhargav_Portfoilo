@@ -70,6 +70,7 @@ export const PROFILE = {
     'Next.js',
     'React',
     'PostgreSQL',
+    'DynamoDB',
     'Amazon Bedrock',
     'ArgoCD',
     'Java',
@@ -105,10 +106,10 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
     period: '2026',
     title: 'Cloud & DevOps Engineering Projects',
-    organization: 'CostPilot • KubeHeal AI • AWS Private Image Pipeline',
-    subline: 'Terraform • AWS • Kubernetes (K3s) • ArgoCD • Bedrock',
+    organization: 'CostPilot • BathSafe • KubeHeal AI • AWS Private Image Pipeline',
+    subline: 'Terraform • AWS Serverless • Kubernetes (K3s) • Go AST • k6 • IoT',
     summary:
-      'Built CostPilot (multi-region AWS scanner, Gemini AI Improvement Chatbot with scope guard & LRU cache, AES-256-GCM/RBAC security, 16 routes, and 56 tests), KubeHeal AI (~90s Kubernetes GitOps healing), and a 25-resource Zero-SSH AWS private VPC pipeline (~60s recovery).',
+      'Built CostPilot (multi-region AWS scanner, Go hclwrite AST + moved{}, pre-PR k6 P99 gate, 90d dependency graph, Gemini AI Chatbot, 67 tests), BathSafe (68-resource AWS Serverless + EventBridge + ESP32/Pi safety platform, 95% cost cut), KubeHeal AI (~90s Kubernetes healing), and a 25-resource Zero-SSH AWS private VPC pipeline.',
   },
   {
     period: 'Jun 2026',
@@ -121,10 +122,10 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
     period: '2025 — 2026',
     title: 'AI, Full-Stack & Core Systems Projects',
-    organization: 'Emotion-Aware AI • MERN • FastAPI • Java 17 • OS & 8086',
-    subline: 'TensorFlow BiLSTM (86%) • React/Node • Java/SQL • 8086 Assembly & C',
+    organization: 'ScarTrace • Emotion-Aware AI • MERN • FastAPI • Java 17 • OS & 8086',
+    subline: 'Hindsight Memory • UCI SECOM • TensorFlow (86%) • React/Node • C/8086',
     summary:
-      'Shipped Emotion-Aware Learning Assistant (86% BiLSTM accuracy across 5 emotions + Gemini + 3-chart Streamlit UI), Smart Parking MERN + QR booking, TaskFlow FastAPI JWT/RBAC, PulseOS process classifier, Real Estate Java 17/MS SQL, 8086 CPU Simulator, EliteVideo DBMS, IPL Analyzer, and C Systems.',
+      'Shipped ScarTrace (25/25 benchmark, 3-hop Hindsight memory, UCI SECOM wafer drift, Q-learning, Groq + 5-agent mesh), Emotion-Aware Learning Assistant (86% BiLSTM + Gemini), Smart Parking MERN + QR booking, TaskFlow FastAPI JWT/RBAC, PulseOS process classifier, Real Estate Java 17/MS SQL, 8086 CPU Simulator, EliteVideo DBMS, IPL Analyzer, and C Systems.',
   },
 ];
 
