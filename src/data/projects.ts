@@ -149,19 +149,25 @@ export const PROJECTS: ProjectItem[] = [
     starred: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/bathsafe',
-    previewImage: '/previews/bathsafe.svg',
+    previewImage: '/dashboards/bathsafe-dashboard.png',
     dashboardGallery: [
       {
-        title: 'AWS Serverless Cloud & Hardware Architecture',
+        title: 'Safety Check-In & Elder Mode Dashboard',
         caption:
-          '68 Terraform resources in ap-southeast-2: CloudFront HTTP/3 + WAFv2, HTTP API v2 + Cognito, ARM64 Lambda, 4 DynamoDB tables, KMS CMK DEK cache, EventBridge Scheduler, and IoT Core SQL filter ($8.25/mo for 1,000 elders).',
-        image: '/dashboards/bathsafe-aws-architecture.png',
+          'Real-time EventBridge countdown session with 1-tap safe confirmation, +10 min extension, English/Hindi/Telugu localization, M–XXL scaling, and emergency quick-assist dock.',
+        image: '/dashboards/bathsafe-dashboard.png',
       },
       {
-        title: 'End-to-End Safety Check-In & Escalation Workflow',
+        title: 'BLE Smartwatch, Voice & Smart Sensor Hub',
         caption:
-          'Deterministic server-side state machine with hands-free door/CO arming, single-use SHA-256 /ack/:token links (6h TTL), priority contact escalation, and CO >= 70 ppm instant bypass.',
-        image: '/dashboards/bathsafe-safety-workflow.png',
+          'Zero-phone automation console integrating Web Bluetooth wrist controls, Voice Assistant commands, and remote ESP32/Arduino Uno CO, PIR, temperature, and sound thresholds.',
+        image: '/dashboards/bathsafe-sensors.png',
+      },
+      {
+        title: 'AWS Serverless Cloud Architecture (ap-southeast-2)',
+        caption:
+          '68 Terraform resources: CloudFront HTTP/3 + WAFv2, HTTP API v2 + Cognito, ARM64 Lambda, 4 DynamoDB tables, KMS CMK DEK cache, EventBridge Scheduler, and IoT Core SQL filter.',
+        image: '/dashboards/bathsafe-aws-architecture.png',
       },
       {
         title: 'Arduino Uno, ESP32 & Raspberry Pi Hardware Prototype',

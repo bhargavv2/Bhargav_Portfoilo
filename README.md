@@ -29,9 +29,9 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 |---|---|
 | ![KubeHeal AI Dashboard](public/dashboards/kubeheal-dashboard.png) | ![Emotion-Aware Analytics](public/dashboards/emotion-3.png) |
 
-| BathSafe — Serverless & Hardware Safety | ScarTrace — Multi-Agent Quality Console |
+| BathSafe — Live Safety & Sensor Dashboard | ScarTrace — Multi-Agent Quality Console |
 |---|---|
-| ![BathSafe Architecture](public/dashboards/bathsafe-aws-architecture.png) | ![ScarTrace Console](public/dashboards/scartrace-console.png) |
+| ![BathSafe Dashboard](public/dashboards/bathsafe-dashboard.png) | ![ScarTrace Console](public/dashboards/scartrace-console.png) |
 
 ---
 
