@@ -141,26 +141,39 @@ export const PROJECTS: ProjectItem[] = [
     eyebrow: 'AWS SERVERLESS & IOT SAFETY',
     tagline: 'Zero-phone elder bathroom safety check-in, CO hazard override & AWS alerting platform',
     description:
-      '68-resource AWS Serverless Terraform platform ($8.25/mo for 1,000 elders — 95% cost cut) with React 19 EN/HI/TE PWA, EventBridge timers, ESP32/Uno CO & motion sensors, and KMS encryption.',
+      'Live AWS Serverless + React 19 PWA platform (68 Terraform resources, 95% cost cut to $8.25/mo) with EventBridge timers, CO/PIR/temp/sound sensors, BLE watch, Alexa, and KMS encryption.',
     summary:
-      'Zero-phone, elder-accessible bathroom safety & carbon monoxide (CO) hazard monitoring platform combining a 68-resource AWS Serverless stack (ap-southeast-2), React 19 Web Push PWA (English/Hindi/Telugu), ESP32/Arduino Uno sensors & Raspberry Pi USB gateway, tested at 4,436 req/sec across 1,000 concurrent users.',
+      'Zero-phone, elder-accessible bathroom safety & CO hazard platform live on Vercel + AWS Serverless (ap-southeast-2): 68 Terraform resources, single-request /api/bootstrap & /api/live telemetry, 2.1 MB ARM64 Lambda runtime, React 19 EN/HI/TE Web Push PWA, ESP32/Arduino Uno & Raspberry Pi gateway, and 4,436 req/sec load benchmark.',
     category: 'Cloud & DevOps',
     featured: true,
     starred: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/bathsafe',
+    demoUrl: 'https://bathsafe-msdo.vercel.app/',
     previewImage: '/dashboards/bathsafe-dashboard.png',
     dashboardGallery: [
       {
-        title: 'Safety Check-In & Elder Mode Dashboard',
+        title: 'Safety Check-In & Active Countdown Dashboard',
         caption:
-          'Real-time EventBridge countdown session with 1-tap safe confirmation, +10 min extension, English/Hindi/Telugu localization, M–XXL scaling, and emergency quick-assist dock.',
+          'Live Vercel production dashboard running server-side EventBridge countdowns with 1-tap "I\'m Done (Safe)", +10 min extension, English/Hindi/Telugu toggle, M–XXL scaling, and Safety Readiness indicator.',
         image: '/dashboards/bathsafe-dashboard.png',
+      },
+      {
+        title: 'AWS Efficiency & Zero-Idle Infrastructure',
+        caption:
+          'Real-time cloud telemetry tracking 95% KMS encryption key cache hits, 0 DynamoDB full table scans, pruned stale timers, 2.1 MB runtime size, and $163.50/mo -> $8.25/mo (1,000 households) FinOps calculator.',
+        image: '/dashboards/bathsafe-aws-finops.png',
+      },
+      {
+        title: 'Live Room Sensors, CO Chart & Protection Pipeline',
+        caption:
+          'Monitors door/motion occupancy, temperature (27.5°C), sound (38 dB), and Bathroom Air CO level (4 ppm SAFE vs 70 ppm instant bypass) alongside the 6-stage encrypted protection pipeline.',
+        image: '/dashboards/bathsafe-telemetry.png',
       },
       {
         title: 'BLE Smartwatch, Voice & Smart Sensor Hub',
         caption:
-          'Zero-phone automation console integrating Web Bluetooth wrist controls, Voice Assistant commands, and remote ESP32/Arduino Uno CO, PIR, temperature, and sound thresholds.',
+          'Zero-phone automation console integrating Web Bluetooth wrist controls, Smart Speaker Voice Assistant commands, and configurable ESP32/Arduino Uno CO, PIR, sound, and temperature thresholds.',
         image: '/dashboards/bathsafe-sensors.png',
       },
       {
@@ -182,19 +195,19 @@ export const PROJECTS: ProjectItem[] = [
         number: '01',
         title: '68-Resource AWS Stack & 95% Cost Cut',
         description:
-          'S3 + CloudFront (HTTP/3, WAFv2), HTTP API v2 + Cognito, ARM64 Node 22 Lambda, EventBridge Scheduler, and 0-scan DynamoDB ($8.25/mo vs $163.50/mo naive).',
+          'S3 + CloudFront (HTTP/3, WAFv2), HTTP API v2 (Cognito + /api/bootstrap & /api/live), 2.1 MB ARM64 Node 22 Lambda, EventBridge Scheduler, and 0-scan DynamoDB ($8.25/mo vs $163.50/mo naive).',
       },
       {
         number: '02',
         title: 'Zero-Phone Sensors & Trilingual Alerts',
         description:
-          'CO detector (>=70 ppm instant bypass), PIR/ultrasonic auto-start/exit, Alexa & BLE watch triggers, plus EN/HI/TE alerts via Gmail/SESv2, Twilio/SNS SMS, Polly Voice, and VAPID Push.',
+          'CO detector (>=70 ppm instant bypass), PIR/ultrasonic auto-start/exit, sound (82 dB) & temp (42°C) routes, Alexa & BLE watch, plus EN/HI/TE Email, SMS, Polly Voice, and VAPID Push.',
       },
       {
         number: '03',
-        title: 'KMS Crypto & 4,436 req/sec Load Tested',
+        title: '95% KMS Cache & 4,436 req/sec Verified',
         description:
-          'AES-256-GCM DEK envelope encryption, HMAC blind indexes, RPO < 1s (35-day PITR), 11/11 backend + 5/5 Pi tests, and 1,000 concurrent users (3,000 reqs, 0 failed).',
+          'AES-256-GCM DEK envelope cache (95% hit rate), HMAC blind indexes, RPO < 1s (35-day PITR), 11/11 backend + 5/5 Pi tests, and 1,000 concurrent users (3,000 reqs, 0 failed).',
       },
     ],
     problemStatement:
@@ -202,15 +215,15 @@ export const PROJECTS: ProjectItem[] = [
     solutionIdea:
       'Run deterministic EventBridge cloud countdowns triggered hands-free by door/motion/CO hardware, Alexa, or BLE watch, escalating with KMS-encrypted PII across Email, SMS, Polly voice calls, and VAPID Web Push.',
     techGroups: [
-      { category: 'AWS & Security', items: ['Terraform (68 Resources)', 'Lambda ARM64 (Node 22)', 'DynamoDB (0 Scans) + KMS CMK', 'EventBridge + WAFv2 + Cognito'] },
+      { category: 'AWS & Security', items: ['Terraform (68 Resources)', 'Lambda ARM64 (2.1 MB ESM)', 'DynamoDB (0 Scans) + KMS CMK', 'HTTP API v2 + WAFv2 + Cognito'] },
       { category: 'PWA & Alerting', items: ['React 19 + TypeScript + Vite', 'EN/HI/TE PWA + VAPID Push', 'Amazon Polly / Translate / SESv2', 'Twilio SMS & Voice / Alexa'] },
       { category: 'IoT & Verification', items: ['ESP32 WiFi & Arduino Uno', 'Raspberry Pi USB Gateway', 'Vitest (11/11) & Pi Unittest (5/5)', '4,436 req/s Load Benchmark'] },
     ],
     architecture: [
-      'Edge & Auth: CloudFront HTTP/3 + WAFv2 (500 req/5m/IP, OWASP/SQLi rules) in front of API Gateway HTTP v2 with native Cognito JWT authorizer and cached OAuth token verification.',
-      'Serverless Compute & Timers: Right-sized ARM64 Lambda functions + one-shot EventBridge Scheduler timers with DeleteSchedule pruning and encrypted SQS DLQ.',
-      'Encrypted Zero-Scan Storage: 4 DynamoDB tables (users, contacts, sessions, alerts) with 35-day PITR, KMS CMK annual rotation, AES-256-GCM DEK cache, and HMAC-SHA256 blind indexes.',
-      'Hardware & Multi-Channel Dispatch: AWS IoT Core SQL filter (ppm >= 70) + signed HMAC Uno/Pi/ESP32 heartbeats routing to Email, SMS, Polly voice calls, and /ack/:token links.',
+      'Edge & API Gateway v2: CloudFront HTTP/3 + WAFv2 (500 req/5m/IP, OWASP/SQLi rules) in front of HTTP API v2 exposing Cognito-protected /api/bootstrap, /api/live, sensor, and TwiML voice endpoints.',
+      'Zero-Idle Compute & Timers: 2.1 MB minified ARM64 Lambda functions + one-shot EventBridge Scheduler timers with DeleteSchedule pruning and encrypted SQS DLQ.',
+      'Encrypted Zero-Scan Storage: 4 DynamoDB tables (users, contacts, sessions, alerts) with 35-day PITR, KMS CMK annual rotation, AES-256-GCM DEK cache (95% hit rate), and HMAC-SHA256 blind indexes.',
+      'Hardware & Multi-Channel Dispatch: AWS IoT Core SQL filter (ppm >= 70) + signed HMAC Uno/Pi/ESP32 heartbeats routing to Email, SMS, Polly voice calls, and single-use /ack/:token links.',
     ],
     workflow: [
       'Entry sensor, BLE watch, Alexa, or 1-tap PWA arms a cloud EventBridge safety timer hands-free.',
