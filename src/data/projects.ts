@@ -235,34 +235,34 @@ export const PROJECTS: ProjectItem[] = [
   {
     slug: 'scartrace',
     title: 'ScarTrace',
-    eyebrow: 'MULTI-AGENT AI & QUALITY INTELLIGENCE',
-    tagline: 'Autonomous semiconductor supply-chain risk & multi-hop memory intelligence',
+    eyebrow: 'HACKWITHHYDERABAD NATIONAL FINALIST • MULTI-AGENT AI',
+    tagline: 'Finalist project built for HackWithHyderabad national hackathon — autonomous supply-chain risk & multi-hop memory intelligence',
     description:
-      'Multi-agent quality engine pairing Hindsight Cloud 3-hop memory, UCI SECOM (590-sensor) drift scoring, SQLite temporal policy gates, Q-learning bandits, and Groq LLMs (25/25 benchmark accuracy).',
+      'Finalist project built for the HackWithHyderabad national hackathon. Pairs Hindsight Cloud 3-hop memory, UCI SECOM (590-sensor) drift scoring, temporal policy gates, Q-learning, and Groq LLMs (25/25 benchmark).',
     summary:
-      'Autonomous supply-chain quality & risk intelligence platform built with FastAPI + Next.js 14 (15 pytest tests), Hindsight Cloud multi-hop persistent memory, real UCI SECOM (1,567 rows, 590 sensors) & NASA IGBT aging telemetry, SQLite temporal policy gates, contextual bandit Q-learning, and a 5-agent Band AI mesh.',
+      'Finalist project built for the HackWithHyderabad national hackathon — an autonomous supply-chain quality & risk intelligence platform built with FastAPI + Next.js 14 (15 pytest tests), Hindsight Cloud multi-hop persistent memory, real UCI SECOM (1,567 rows, 590 sensors) & NASA IGBT aging telemetry, SQLite temporal policy gates, contextual bandit Q-learning, and a 5-agent Band AI mesh.',
     category: 'AI & ML',
     featured: true,
     starred: true,
     year: '2026',
-    githubUrl: 'https://github.com/Scartrace/scartrace',
+    githubUrl: 'https://github.com/bhargavv2/scartrace',
     demoUrl: 'https://scartrace.vercel.app',
     previewImage: '/dashboards/scartrace-console.png',
     dashboardGallery: [
       {
         title: 'ScarTrace Inspection Console & Guided Workflow',
         caption:
-          'Live Next.js 14 console on Vercel with auto-detected PDF/CSV Certificate-of-Conformance upload, 3-tier inspection depth, 3-hop supplier trace, and 25/25 benchmark validation.',
+          'Finalist build from the HackWithHyderabad national hackathon: live Next.js 14 console on Vercel with auto-detected PDF/CSV Certificate-of-Conformance upload, 3-tier inspection depth, 3-hop supplier trace, and 25/25 benchmark validation.',
         image: '/dashboards/scartrace-console.png',
       },
     ],
-    badges: ['FastAPI & Next.js 14', 'Hindsight Memory', 'Groq LLMs', 'Q-Learning', 'UCI SECOM'],
+    badges: ['National Finalist', 'HackWithHyderabad', 'FastAPI & Next.js 14', 'Hindsight Memory', 'Groq LLMs', 'Q-Learning', 'UCI SECOM'],
     highlights: [
       {
         number: '01',
-        title: '25/25 Counterfactual Benchmark Accuracy',
+        title: 'HackWithHyderabad Finalist • 25/25 Accuracy',
         description:
-          'Catches 20/20 risky semiconductor shipments missed by stateless baseline checks (100% recall) and approves 5/5 clean suppliers with zero false holds.',
+          'Finalist project built for the HackWithHyderabad national hackathon; achieves 25/25 counterfactual accuracy catching 20/20 risky shipments (100% recall) and approving 5/5 clean lots.',
       },
       {
         number: '02',
@@ -297,6 +297,91 @@ export const PROJECTS: ProjectItem[] = [
       'System resolves 3-hop supplier genealogy via Hindsight Cloud and checks active SQLite temporal safety rules.',
       'UCI SECOM / IGBT drift scorer and 5-agent reasoning evaluate counterfactual risks against Memory OFF vs. Memory ON.',
       'Quality engineer records final sign-off and +1/-1 outcome feedback to update bandit Q-scores and Hindsight Knowledge Pages.',
+    ],
+  },
+  {
+    slug: 'kaalachakra',
+    title: 'KAALACHAKRA',
+    eyebrow: '3D TEMPORAL-ECHO PUZZLE GAME',
+    tagline: 'Deterministic 60 Hz 3D courtyard puzzle inspired by Holi, Diwali, Sankranti & Onam',
+    description:
+      'Interactive Three.js & WebGL2 temporal-echo puzzle game where you record and layer 4 synchronized festival echoes across 60s loops, backed by BFS path coaching, Web Audio synthesis, and 23 Vitest + Playwright tests.',
+    summary:
+      'Deterministic 60 Hz 3D temporal-echo puzzle game built with TypeScript, Three.js (perspective 3D mural gallery + orthographic 7×7 courtyard), and Canvas 2D graceful fallback. Record and layer festival echoes across Holi, Diwali, Sankranti, and Onam over 60-second takes using mirror refraction, kite wind gates, live BFS shortest-path arrows, and 23 automated Vitest + Playwright tests.',
+    category: 'Full Stack',
+    featured: true,
+    starred: true,
+    year: '2026',
+    githubUrl: 'https://github.com/bhargavv2/kaalachakra',
+    demoUrl: 'https://kaalachakra-chi.vercel.app',
+    previewImage: '/dashboards/kaalachakra-chapter3.png',
+    dashboardGallery: [
+      {
+        title: 'Chapter III • Four-Season Simultaneous Harmony',
+        caption:
+          'Coordinates all four festival echoes (Holi, Diwali, Sankranti, Onam) across rotated brass mirrors, extended kite gates, and Onam lotus ripples to hold 2.0-second mandala harmony.',
+        image: '/dashboards/kaalachakra-chapter3.png',
+      },
+      {
+        title: 'Title Screen & Interactive 3D Festival Gallery',
+        caption:
+          'Interactive perspective Three.js gallery spotlighting four festival paintings alongside Chapters I–III, Guided vs. Pure Puzzle (+20% score), and Reduced Motion options.',
+        image: '/dashboards/kaalachakra-opening.png',
+      },
+      {
+        title: 'Chapter I • Two-Echo Courtyard & Live BFS Coach',
+        caption:
+          'Displays shortest walkable BFS hints ("Move RIGHT -> Golden Diya (3 steps)"), 60s Echo Timeline scrubber, and lantern-lit 3D backdrops.',
+        image: '/dashboards/kaalachakra-echoes.png',
+      },
+      {
+        title: 'Finale Celebration & Resonance Star Rating',
+        caption:
+          'Unites all four seasonal roles on stations for 120 consecutive ticks (2.0s) to bloom the central mandala and award 1–3 stars plus Resonance Score.',
+        image: '/dashboards/kaalachakra-finale.png',
+      },
+    ],
+    badges: ['Three.js / WebGL2', 'TypeScript', '60 Hz Simulation', 'BFS Path Coach', 'Vitest & Playwright'],
+    highlights: [
+      {
+        number: '01',
+        title: 'Deterministic 60 Hz Echo Engine',
+        description:
+          'Steps at fixed 1/60s ticks (3,600 ticks / 360 command slots per 60s take) with simultaneous before-snapshot gate checks so 30 fps, 60 fps, and 120 fps run identically.',
+      },
+      {
+        number: '02',
+        title: 'Dual-Stage 3D & Canvas 2D Fallback',
+        description:
+          'Renders a perspective 3D mural gallery behind an orthographic Three.js 7×7 courtyard (`Backdrop3D` + `CourtyardScene`), falling back seamlessly to Canvas 2D without WebGL2.',
+      },
+      {
+        number: '03',
+        title: 'BFS Coach, Web Audio & 23 Tests',
+        description:
+          'Live BFS shortest-path arrows, procedural Web Audio synthesizer, guarded `kaalachakra:v1` persistence, 19 Vitest simulation tests, and 4 Playwright E2E specs.',
+      },
+    ],
+    problemStatement:
+      'Temporal-echo puzzle games frequently suffer refresh-rate timing drift across monitors, desynchronized gate races during rewind, or unclear spatial feedback around locked courtyard barriers.',
+    solutionIdea:
+      'Decouple a pure fixed-60 Hz simulation engine (`step.ts`, `tapes.ts`) from a dual-stage Three.js / Canvas 2D renderer, enforcing atomic snapshot gates and live BFS path guidance.',
+    techGroups: [
+      { category: '3D & Audio', items: ['Three.js 0.174 (WebGL2)', 'Orthographic & Perspective Stages', 'Canvas 2D / CSS 3D Fallback', 'Procedural Web Audio Synth'] },
+      { category: 'Simulation & AI', items: ['TypeScript 5.8 (Strict)', 'Fixed 60 Hz Loop & Snapshot Gates', 'Echo Tape Recorder & Undo', 'Live BFS Shortest-Path Coach'] },
+      { category: 'QA & Deployment', items: ['Vitest (19 Engine Tests)', 'Playwright E2E (4 Specs)', 'Vite 6 Production Bundle', 'Vercel Live Release'] },
+    ],
+    architecture: [
+      'Fixed 60 Hz Controller & Pure Stepper: GameController steps src/game/step.ts in deterministic 1/60s ticks with 10-tick command slots and simultaneous before-snapshot gate resolution.',
+      'Temporal Tape & Resilience: src/game/tapes.ts pads, seals, and replays up to 4 concurrent festival echoes with localStorage kaalachakra:v1 validation and blocked-storage fallbacks.',
+      'Dual Three.js Renderer + Canvas 2D Fallback: Backdrop3D drives dynamic curved festival murals behind an orthographic 7×7 CourtyardScene, degrading cleanly if WebGL2 fails.',
+      'Accessibility & Automated Verification: 19 Vitest unit tests + 4 Playwright E2E specs covering mobile 360×800, 5 restarts, storage corruption, WebGL2 failure, and Reduced Motion.',
+    ],
+    workflow: [
+      'Select Chapter I–III (or spotlight any festival mural on the title screen), preview courtyard floor arrows paused at 60.0s, and click Continue.',
+      'Collect both festival offerings with WASD/Arrows or tap-and-hold D-Pad, operate mirror refraction or kite line mechanisms (`E`), and press Space to Seal Echo.',
+      'Rewind to 0s and layer subsequent seasonal echoes alongside earlier recordings as unlocked gates open on command boundaries.',
+      'Occupy all active seasonal stations simultaneously for 120 consecutive ticks (2.0s) to illuminate the four-quadrant mandala.',
     ],
   },
   {
@@ -674,7 +759,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Backend task management service built with FastAPI, Pydantic validation, hashed credentials, JWT bearer auth, and SQLAlchemy ORM supporting both SQLite and PostgreSQL.',
     category: 'Full Stack',
-    featured: true,
+    featured: false,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/Taskmanager',
     previewImage: '/previews/taskflow-api.svg',

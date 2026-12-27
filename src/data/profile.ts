@@ -71,6 +71,7 @@ export const PROFILE = {
     'React',
     'PostgreSQL',
     'DynamoDB',
+    'Three.js',
     'Amazon Bedrock',
     'ArgoCD',
     'Java',
@@ -122,10 +123,10 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
     period: '2025 — 2026',
     title: 'AI, Full-Stack & Core Systems Projects',
-    organization: 'ScarTrace • Emotion-Aware AI • MERN • FastAPI • Java 17 • OS & 8086',
-    subline: 'Hindsight Memory • UCI SECOM • TensorFlow (86%) • React/Node • C/8086',
+    organization: 'HackWithHyderabad National Finalist (ScarTrace) • Kaalachakra • Emotion-Aware AI • MERN & OS',
+    subline: 'National Hackathon Finalist • Three.js/WebGL2 • Hindsight Memory • UCI SECOM • TensorFlow',
     summary:
-      'Shipped ScarTrace (25/25 benchmark, 3-hop Hindsight memory, UCI SECOM wafer drift, Q-learning, Groq + 5-agent mesh), Emotion-Aware Learning Assistant (86% BiLSTM + Gemini), Smart Parking MERN + QR booking, TaskFlow FastAPI JWT/RBAC, PulseOS process classifier, Real Estate Java 17/MS SQL, 8086 CPU Simulator, EliteVideo DBMS, IPL Analyzer, and C Systems.',
+      'Built ScarTrace as a National Finalist project for the HackWithHyderabad national hackathon (25/25 benchmark, 3-hop Hindsight memory, UCI SECOM wafer drift, Q-learning, Groq + 5-agent mesh), Kaalachakra (deterministic 60 Hz Three.js/WebGL2 courtyard puzzle, 23 automated tests), Emotion-Aware Learning Assistant (86% BiLSTM + Gemini), Smart Parking MERN + QR booking, TaskFlow FastAPI JWT/RBAC, PulseOS process classifier, Real Estate Java 17/MS SQL, 8086 CPU Simulator, EliteVideo DBMS, IPL Analyzer, and C Systems.',
   },
 ];
 
