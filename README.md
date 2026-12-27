@@ -90,7 +90,7 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 - **Databases:** PostgreSQL, SQL, DynamoDB
 
 ### Achievements (`#achievements`)
-- **HackWithHyderabad — National Finalist (`2026`)**: Held at the **Microsoft Office** — selected among the **Top 50 groups out of 22,000+ registered participants**. Built **ScarTrace**, an autonomous multi-agent supply-chain quality & risk intelligence platform achieving `25/25` counterfactual accuracy ([Repo](https://github.com/bhargavv2/scartrace) · [Live Demo](https://scartrace.vercel.app)).
+- **Hack With Hyderabad — National Finalist (`2026`)**: Selected in the **Top 50 teams among 22,000 participants at Hack With Hyderabad, hosted at Microsoft Office, Hyderabad**. Built **ScarTrace**, an autonomous multi-agent supply-chain quality & risk intelligence platform achieving `25/25` counterfactual accuracy ([Repo](https://github.com/bhargavv2/scartrace) · [Live Demo](https://scartrace.vercel.app)).
 
 ### Education (`#education`)
 - **B.Tech in Computer Science & Engineering (Cloud Computing)** — SRM University-AP (`2024 — 2028`, **CGPA: 8.0**)
