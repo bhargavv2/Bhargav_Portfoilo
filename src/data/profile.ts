@@ -34,6 +34,19 @@ export interface CertificationItem {
   iconName: 'cloud' | 'sparkles' | 'code' | 'award';
 }
 
+export interface AchievementItem {
+  badge: string;
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  tags: string[];
+  projectPath?: string;
+  githubUrl?: string;
+  demoUrl?: string;
+  year: string;
+}
+
 export interface EngineeringPillar {
   eyebrow: string;
   title: string;
@@ -49,8 +62,8 @@ export const PROFILE = {
   location: 'Guntur, Andhra Pradesh, India',
   eyebrow: 'AWS CERTIFIED SOLUTIONS ARCHITECT – ASSOCIATE',
   hackathonBadge: 'HACKWITHHYDERABAD NATIONAL FINALIST',
-  tagline: 'Building Autonomous Cloud Systems, AI Agents & Full-Stack Software',
-  bio: 'CSE (Cloud Computing) student at SRM University-AP, AWS Certified Solutions Architect – Associate, and HackWithHyderabad National Finalist focused on Cloud Engineering, DevOps, and Applied Generative AI. Completed a Semester Abroad Program at INTI International University, Malaysia and the Meta Full Stack Developer Specialization.',
+  tagline: 'Building Intelligent Systems. Automating Everything.',
+  bio: 'Engineering scalable solutions across Cloud, DevOps, Agentic AI and Full-Stack Development. Leveraging Orca to orchestrate AI agents, automate complex workflows and turn ideas into intelligent systems.',
   email: 'bhargavtanguturi2@gmail.com',
   phone: '+91 9346591636',
   languages: ['Telugu', 'English', 'Hindi'],
@@ -59,24 +72,21 @@ export const PROFILE = {
   linkedinUrl: 'https://www.linkedin.com/in/bhargav-tanguturi-5b36b6240',
   marqueeTech: [
     'AWS Solutions Architect',
+    'Orca',
+    'Agentic AI',
     'Terraform',
     'AWS',
-    'Google Cloud',
     'Kubernetes',
     'Docker',
     'Python',
-    'Django',
-    'FastAPI',
+    'Go',
     'TypeScript',
     'Next.js',
-    'React',
     'PostgreSQL',
     'DynamoDB',
     'Three.js',
     'Amazon Bedrock',
-    'ArgoCD',
     'Java',
-    '8086 Assembly',
   ],
 };
 
@@ -196,6 +206,22 @@ export const CERTIFICATIONS: CertificationItem[] = [
   },
 ];
 
+export const ACHIEVEMENTS: AchievementItem[] = [
+  {
+    badge: 'National Finalist',
+    eyebrow: 'NATIONAL HACKATHON • HACKWITHHYDERABAD',
+    title: 'HackWithHyderabad — National Finalist',
+    subtitle: 'Finalist project built for the HackWithHyderabad national hackathon · ScarTrace',
+    description:
+      'Became a National Finalist at HackWithHyderabad by building ScarTrace, an autonomous multi-agent supply-chain quality and risk intelligence platform pairing Hindsight Cloud 3-hop persistent memory, UCI SECOM wafer telemetry drift scoring, temporal policy gates, contextual bandit Q-learning, and a 5-agent Band AI mesh achieving 25/25 counterfactual accuracy.',
+    tags: ['National Finalist', 'HackWithHyderabad', 'ScarTrace', 'Agentic AI', '25/25 Benchmark'],
+    projectPath: '/projects/scartrace',
+    githubUrl: 'https://github.com/bhargavv2/scartrace',
+    demoUrl: 'https://scartrace.vercel.app',
+    year: '2026',
+  },
+];
+
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: 'cloud-iac',
@@ -204,28 +230,34 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: ['AWS', 'Terraform'],
   },
   {
-    id: 'devops-os',
-    title: 'DevOps & OS',
+    id: 'devops-systems',
+    title: 'DevOps & Systems',
     iconName: 'terminal',
-    skills: ['Docker', 'Kubernetes', 'Git', 'CI/CD', 'Linux', 'Bash'],
+    skills: ['Docker', 'Kubernetes', 'Linux', 'Git', 'CI/CD'],
   },
   {
-    id: 'ai-ml',
-    title: 'AI & Machine Learning',
+    id: 'genai-automation',
+    title: 'Generative AI & Automation',
     iconName: 'brain',
-    skills: ['Generative AI', 'NLP', 'Deep Learning', 'TensorFlow'],
+    skills: [
+      'Generative AI',
+      'Agentic AI',
+      'Orca',
+      'Multi-Agent Orchestration',
+      'Workflow Automation',
+    ],
   },
   {
-    id: 'programming-web',
-    title: 'Programming & Web',
+    id: 'programming-fullstack',
+    title: 'Programming & Full-Stack',
     iconName: 'server',
-    skills: ['Python', 'Java', 'SQL', 'Next.js', 'Advanced DSA'],
+    skills: ['Python', 'Go', 'Java', 'TypeScript', 'Next.js'],
   },
   {
     id: 'databases',
     title: 'Databases',
     iconName: 'database',
-    skills: ['PostgreSQL', 'RDBMS'],
+    skills: ['PostgreSQL', 'SQL', 'DynamoDB'],
   },
 ];
 

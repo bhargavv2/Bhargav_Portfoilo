@@ -19,7 +19,7 @@ export function SkillsSection() {
         <SectionHeader
           eyebrow="CAPABILITIES"
           title="Technical Skills"
-          description="Core technologies across cloud infrastructure, DevOps automation, applied generative AI, and full-stack software."
+          description="Core technologies across cloud infrastructure, DevOps systems, generative & agentic AI orchestration, and full-stack software."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-5">

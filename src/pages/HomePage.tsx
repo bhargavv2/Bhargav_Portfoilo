@@ -1,4 +1,5 @@
 import { TechMarquee } from '../components/TechMarquee';
+import { AchievementsSection } from '../components/sections/AchievementsSection';
 import { CertificationsSection } from '../components/sections/CertificationsSection';
 import { ContactSection } from '../components/sections/ContactSection';
 import { EducationSection } from '../components/sections/EducationSection';
@@ -16,6 +17,7 @@ export function HomePage() {
       <ProjectsSection />
       <SkillsSection />
       <EducationSection />
+      <AchievementsSection />
       <CertificationsSection />
       <ContactSection />
     </main>

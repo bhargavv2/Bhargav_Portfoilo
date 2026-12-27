@@ -1,6 +1,6 @@
 # Bhargav Tanguturi — Developer Portfolio
 
-Personal portfolio for **Bhargav Tanguturi** (`@bhargavtanguturi`), B.Tech CSE (Cloud Computing) student at **SRM University-AP**, **AWS Certified Solutions Architect – Associate**, and **HackWithHyderabad National Finalist**, showcasing Cloud/DevOps platforms, AI/ML applications, full-stack web apps, and systems engineering projects.
+Personal portfolio for **Bhargav Tanguturi** (`@bhargavtanguturi`), B.Tech CSE (Cloud Computing) student at **SRM University-AP**, **AWS Certified Solutions Architect – Associate**, and **HackWithHyderabad National Finalist** — engineering scalable solutions across Cloud, DevOps, Agentic AI, Orca orchestration, and Full-Stack Development.
 
 - **Live Deployment:** [bhargav-portfolio-nine-theta.vercel.app](https://bhargav-portfolio-nine-theta.vercel.app)
 - **GitHub:** [github.com/bhargavv2](https://github.com/bhargavv2)
@@ -50,7 +50,7 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 ### Application Routes (`src/App.tsx`)
 | Route | Page Component | Purpose |
 |---|---|---|
-| `/` | `HomePage` | Hero, Tech Marquee, Experience Timeline, Selected Projects (`★ Featured`), Technical Skills, Education, Certifications, and Contact |
+| `/` | `HomePage` | Hero, Tech Marquee, Experience Timeline, Selected Projects (`★ Featured`), Technical Skills, Education, Achievements, Certifications, and Contact |
 | `/projects` | `ProjectsPage` | Filterable archive across all 16 projects (`All`, `Cloud & DevOps`, `AI & ML`, `Full Stack`, `Systems & DB`) |
 | `/projects/:slug` | `ProjectDetailPage` | Architecture breakdown, problem/solution summary, workflow steps, tech stack, and interactive dashboard gallery |
 | `/featured` | `ProjectsPage` | Alias to the project showcase view |
@@ -84,10 +84,13 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 
 ### Technical Skills (`#skills`)
 - **Cloud Computing & IaC:** AWS, Terraform
-- **DevOps & OS:** Docker, Kubernetes, Git, CI/CD, Linux, Bash
-- **AI & Machine Learning:** Generative AI, NLP, Deep Learning, TensorFlow
-- **Programming & Web:** Python, Java, SQL, Next.js, Advanced DSA
-- **Databases:** PostgreSQL, RDBMS
+- **DevOps & Systems:** Docker, Kubernetes, Linux, Git, CI/CD
+- **Generative AI & Automation:** Generative AI, Agentic AI, Orca, Multi-Agent Orchestration, Workflow Automation
+- **Programming & Full-Stack:** Python, Go, Java, TypeScript, Next.js
+- **Databases:** PostgreSQL, SQL, DynamoDB
+
+### Achievements (`#achievements`)
+- **HackWithHyderabad — National Finalist (`2026`)**: Built **ScarTrace**, an autonomous multi-agent supply-chain quality & risk intelligence platform achieving `25/25` counterfactual accuracy ([Repo](https://github.com/bhargavv2/scartrace) · [Live Demo](https://scartrace.vercel.app)).
 
 ### Education (`#education`)
 - **B.Tech in Computer Science & Engineering (Cloud Computing)** — SRM University-AP (`2024 — 2028`, **CGPA: 8.0**)
@@ -143,6 +146,7 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
             ├── ProjectsSection.tsx
             ├── SkillsSection.tsx
             ├── EducationSection.tsx
+            ├── AchievementsSection.tsx
             ├── CertificationsSection.tsx
             └── ContactSection.tsx
 ```
