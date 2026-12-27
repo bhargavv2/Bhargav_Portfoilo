@@ -302,86 +302,98 @@ export const PROJECTS: ProjectItem[] = [
   {
     slug: 'kaalachakra',
     title: 'KAALACHAKRA',
-    eyebrow: '3D TEMPORAL-ECHO PUZZLE GAME',
-    tagline: 'Deterministic 60 Hz 3D courtyard puzzle inspired by Holi, Diwali, Sankranti & Onam',
+    eyebrow: '3D FESTIVAL ARCADE • 120 HZ WEBGL2',
+    tagline: 'Elder-friendly 120 Hz 3D Festival City Arcade across Holi, Diwali, Sankranti & Onam',
     description:
-      'Interactive Three.js & WebGL2 temporal-echo puzzle game where you record and layer 4 synchronized festival echoes across 60s loops, backed by BFS path coaching, Web Audio synthesis, and 23 Vitest + Playwright tests.',
+      'Ultra-responsive 120 Hz Three.js & WebGL2 Festival City Arcade featuring 4 interactive festival games, Solo & 2–4 Player Local Multiplayer podiums, a 4-step Practice Warm-up Trial, 🔥 2× Fever Rush, shareable PNG score cards, and 11 Vitest + Playwright tests.',
     summary:
-      'Deterministic 60 Hz 3D temporal-echo puzzle game built with TypeScript, Three.js (perspective 3D mural gallery + orthographic 7×7 courtyard), and Canvas 2D graceful fallback. Record and layer festival echoes across Holi, Diwali, Sankranti, and Onam over 60-second takes using mirror refraction, kite wind gates, live BFS shortest-path arrows, and 23 automated Vitest + Playwright tests.',
+      '120 Hz fixed-timestep 3D Festival City Arcade built with TypeScript, Three.js WebGL2, and Canvas 2D fallback for elder-and-family play at 100+ concurrent users. Compete Solo or 2–4 Player pass-and-play across Holi (Colour Blast), Diwali (Light the Night), Sankranti (Kite Clash), and Onam (3-lane Boat Rush) with guided practice warm-ups, 2× Fever Rush combos, Web Audio chimes, shareable PNG Score/Winner Cards, and immutable edge caching.',
     category: 'Full Stack',
     featured: true,
     starred: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/kaalachakra',
     demoUrl: 'https://kaalachakra-chi.vercel.app',
-    previewImage: '/dashboards/kaalachakra-chapter3.png',
+    previewImage: '/dashboards/kaalachakra-opening.png',
     dashboardGallery: [
       {
-        title: 'Chapter III • Four-Season Simultaneous Harmony',
+        title: 'Festival City Arcade Lobby • Login, Solo & 2–4 Multiplayer',
         caption:
-          'Coordinates all four festival echoes (Holi, Diwali, Sankranti, Onam) across rotated brass mirrors, extended kite gates, and Onam lotus ripples to hold 2.0-second mandala harmony.',
-        image: '/dashboards/kaalachakra-chapter3.png',
-      },
-      {
-        title: 'Title Screen & Interactive 3D Festival Gallery',
-        caption:
-          'Interactive perspective Three.js gallery spotlighting four festival paintings alongside Chapters I–III, Guided vs. Pure Puzzle (+20% score), and Reduced Motion options.',
+          'Elder-and-family-friendly 3D arcade launcher with named player login, Solo or 2–4 Player Local Multiplayer modes, Difficulty selector, Practice Warm-up entry, and personal best stats.',
         image: '/dashboards/kaalachakra-opening.png',
       },
       {
-        title: 'Chapter I • Two-Echo Courtyard & Live BFS Coach',
+        title: '4-Step Guided Practice Warm-up Trial',
         caption:
-          'Displays shortest walkable BFS hints ("Move RIGHT -> Golden Diya (3 steps)"), 60s Echo Timeline scrubber, and lantern-lit 3D backdrops.',
-        image: '/dashboards/kaalachakra-echoes.png',
+          'Interactive no-timer warm-up onboarding walking players through single-tap/hover interaction, combo building, hazard avoidance, and launch readiness across desktop and mobile.',
+        image: '/dashboards/kaalachakra-trial.png',
       },
       {
-        title: 'Finale Celebration & Resonance Star Rating',
+        title: 'Holi • Colour Blast (30s High-Speed Gulal Arcade)',
         caption:
-          'Unites all four seasonal roles on stations for 120 consecutive ticks (2.0s) to bloom the central mandala and award 1–3 stars plus Resonance Score.',
-        image: '/dashboards/kaalachakra-finale.png',
+          'Splash festive gulal targets across a glowing 3D festival stage while chaining streaks into 🔥 2× Fever Rush and dodging soot clouds.',
+        image: '/dashboards/kaalachakra-holi.png',
+      },
+      {
+        title: 'Diwali • Light the Night (Precision Diya & Lantern Lighting)',
+        caption:
+          'Spark rows of 3D terracotta diyas and sky lanterns in rhythm during the 30-second countdown while steering clear of fizzlers and gust gusts.',
+        image: '/dashboards/kaalachakra-diwali.png',
+      },
+      {
+        title: 'Sankranti • Kite Clash (3D Rooftop Sky Reflex Duel)',
+        caption:
+          'Cut rival kites and catch golden makar boosts across a sunlit rooftop skybox with crisp 120 Hz pointer/touch tracking.',
+        image: '/dashboards/kaalachakra-sankranti.png',
+      },
+      {
+        title: 'Onam • Boat Rush (3-Lane Snake Boat Regatta)',
+        caption:
+          'Steer a vallam kali snake boat across three stylized Pampa river lanes, collecting golden lotuses and Fever Rush boosts while dodging log obstacles.',
+        image: '/dashboards/kaalachakra-onam.png',
       },
     ],
-    badges: ['Three.js / WebGL2', 'TypeScript', '60 Hz Simulation', 'BFS Path Coach', 'Vitest & Playwright'],
+    badges: ['Three.js / WebGL2', '120 Hz 4-Game Arcade', '2–4P Multiplayer', 'PNG Score Cards', 'Vitest & Playwright'],
     highlights: [
       {
         number: '01',
-        title: 'Deterministic 60 Hz Echo Engine',
+        title: '4-Game 120 Hz Festival Arcade',
         description:
-          'Steps at fixed 1/60s ticks (3,600 ticks / 360 command slots per 60s take) with simultaneous before-snapshot gate checks so 30 fps, 60 fps, and 120 fps run identically.',
+          'Runs a fixed 120 Hz simulation timestep across Holi Colour Blast, Diwali Light the Night, Sankranti Kite Clash, and 3-lane Onam Boat Rush with 🔥 2× Fever Rush.',
       },
       {
         number: '02',
-        title: 'Dual-Stage 3D & Canvas 2D Fallback',
+        title: 'Solo, 2–4P Podium & Guided Warm-up',
         description:
-          'Renders a perspective 3D mural gallery behind an orthographic Three.js 7×7 courtyard (`Backdrop3D` + `CourtyardScene`), falling back seamlessly to Canvas 2D without WebGL2.',
+          'Includes named Login profiles, 4-step Practice Warm-up Trial, seeded 2–4 Player Local Multiplayer pass-and-play Winner Podiums, and Canvas PNG Score/Winner Cards.',
       },
       {
         number: '03',
-        title: 'BFS Coach, Web Audio & 23 Tests',
+        title: 'Dual WebGL2 + 2D Fallback & Edge Scale',
         description:
-          'Live BFS shortest-path arrows, procedural Web Audio synthesizer, guarded `kaalachakra:v1` persistence, 19 Vitest simulation tests, and 4 Playwright E2E specs.',
+          'Pairs Three.js Backdrop3D + ArcadeScene3D with a Canvas 2D fallback renderer, kaalachakra:v3 storage, stateless vercel.json CDN caching for 100+ users, and 11 automated tests.',
       },
     ],
     problemStatement:
-      'Temporal-echo puzzle games frequently suffer refresh-rate timing drift across monitors, desynchronized gate races during rewind, or unclear spatial feedback around locked courtyard barriers.',
+      'Browser arcade experiences often overwhelm casual and elder family players with unclear controls, single-screen lag on modest devices, or server bottlenecks during group play.',
     solutionIdea:
-      'Decouple a pure fixed-60 Hz simulation engine (`step.ts`, `tapes.ts`) from a dual-stage Three.js / Canvas 2D renderer, enforcing atomic snapshot gates and live BFS path guidance.',
+      'Build an elder-friendly 120 Hz Three.js + Canvas 2D arcade featuring a 4-step Practice Warm-up, seeded 2–4 Player local turn podiums, PNG share cards, and stateless edge-cached assets.',
     techGroups: [
-      { category: '3D & Audio', items: ['Three.js 0.174 (WebGL2)', 'Orthographic & Perspective Stages', 'Canvas 2D / CSS 3D Fallback', 'Procedural Web Audio Synth'] },
-      { category: 'Simulation & AI', items: ['TypeScript 5.8 (Strict)', 'Fixed 60 Hz Loop & Snapshot Gates', 'Echo Tape Recorder & Undo', 'Live BFS Shortest-Path Coach'] },
-      { category: 'QA & Deployment', items: ['Vitest (19 Engine Tests)', 'Playwright E2E (4 Specs)', 'Vite 6 Production Bundle', 'Vercel Live Release'] },
+      { category: '3D Graphics & Audio', items: ['Three.js WebGL2 (Backdrop3D + ArcadeScene3D)', 'Canvas 2D Fallback Renderer', 'Procedural Web Audio Chimes', 'Canvas PNG Score Card Generator'] },
+      { category: 'Arcade & Multiplayer', items: ['TypeScript (Strict)', 'Fixed 120 Hz Game Loop', '4 Festival Modes & 3-Lane Onam Runner', '2–4 Player Seeded Local Podium + Fever Rush'] },
+      { category: 'QA & Edge Delivery', items: ['Vitest (7 Engine Tests)', 'Playwright E2E (4 Arcade Specs)', 'kaalachakra:v3 Local Storage', 'Vercel Stateless Immutable Caching (100+ Users)'] },
     ],
     architecture: [
-      'Fixed 60 Hz Controller & Pure Stepper: GameController steps src/game/step.ts in deterministic 1/60s ticks with 10-tick command slots and simultaneous before-snapshot gate resolution.',
-      'Temporal Tape & Resilience: src/game/tapes.ts pads, seals, and replays up to 4 concurrent festival echoes with localStorage kaalachakra:v1 validation and blocked-storage fallbacks.',
-      'Dual Three.js Renderer + Canvas 2D Fallback: Backdrop3D drives dynamic curved festival murals behind an orthographic 7×7 CourtyardScene, degrading cleanly if WebGL2 fails.',
-      'Accessibility & Automated Verification: 19 Vitest unit tests + 4 Playwright E2E specs covering mobile 360×800, 5 restarts, storage corruption, WebGL2 failure, and Reduced Motion.',
+      'Fixed 120 Hz Engine & 4 Festival Modes: Deterministic 1/120s simulation loop driving Holi (Colour Blast), Diwali (Light the Night), Sankranti (Kite Clash), and Onam (3-lane Boat Rush) with 30s rounds and 🔥 2× Fever Rush at 4× combo or final 8s.',
+      'Dual Renderer Pipeline: Backdrop3D and ArcadeScene3D deliver 3D WebGL2 visuals while seamlessly falling back to Fallback2DRenderer on headless or GPU-constrained browsers.',
+      'Family Multiplayer, Warm-up & PNG Cards: Seeded fairness lets 2–4 named players compete turn-by-turn to a Winner Podium, guided by a 4-step Practice Trial and shareable PNG cards (shareCard.ts).',
+      'Edge Scale & Verification: Stateless bundle with immutable vercel.json asset caching for 100+ concurrent users, kaalachakra:v3 profile state, and 11 automated tests (7 Vitest + 4 Playwright).',
     ],
     workflow: [
-      'Select Chapter I–III (or spotlight any festival mural on the title screen), preview courtyard floor arrows paused at 60.0s, and click Continue.',
-      'Collect both festival offerings with WASD/Arrows or tap-and-hold D-Pad, operate mirror refraction or kite line mechanisms (`E`), and press Space to Seal Echo.',
-      'Rewind to 0s and layer subsequent seasonal echoes alongside earlier recordings as unlocked gates open on command boundaries.',
-      'Occupy all active seasonal stations simultaneously for 120 consecutive ticks (2.0s) to illuminate the four-quadrant mandala.',
+      'Sign in with your player name on the Festival City Arcade lobby, choose Solo or 2–4 Player Local Multiplayer, and pick Easy/Normal/Fast difficulty.',
+      'Optionally launch the 4-Step Practice Warm-up Trial to try tap, lane-switching, combo, and Fever Rush mechanics without any countdown pressure.',
+      'Play any of the 4 30-second festival games — chaining hits to trigger 🔥 2× Fever Rush and climb the round score.',
+      'Compare turns on the Multiplayer Winner Podium (or personal best leaderboard) and download a shareable PNG Score/Winner Card.',
     ],
   },
   {
@@ -395,7 +407,6 @@ export const PROJECTS: ProjectItem[] = [
       'AI-assisted GitOps remediation engine engineered under $10 total cloud cost that cuts Kubernetes crash Mean Time to Recovery (MTTR) from ~45–60 minutes down to ~90 seconds.',
     category: 'Cloud & DevOps',
     featured: true,
-    starred: true,
     year: '2026',
     sourceLabel: 'Local Build',
     previewImage: '/dashboards/kubeheal-dashboard.png',

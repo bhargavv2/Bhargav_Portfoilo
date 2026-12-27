@@ -115,30 +115,6 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     summary:
       'Completed intensive AWS architecture preparation from September to November 2026 and earned the AWS Certified Solutions Architect – Associate credential validating resilient, cost-optimized, zero-trust VPC, compute, IAM, and storage designs.',
   },
-  {
-    period: '2026',
-    title: 'Cloud & DevOps Engineering Projects',
-    organization: 'CostPilot • BathSafe • KubeHeal AI • AWS Private Image Pipeline',
-    subline: 'Terraform • AWS Serverless • Kubernetes (K3s) • Go AST • k6 • IoT',
-    summary:
-      'Built CostPilot (multi-region AWS scanner, Go hclwrite AST + moved{}, pre-PR k6 P99 gate, 90d dependency graph, Gemini AI Chatbot, 67 tests), BathSafe (68-resource AWS Serverless + EventBridge + ESP32/Pi safety platform, 95% cost cut), KubeHeal AI (~90s Kubernetes healing), and a 25-resource Zero-SSH AWS private VPC pipeline.',
-  },
-  {
-    period: 'Jun 2026',
-    title: 'Meta Full Stack Developer Certification',
-    organization: 'Meta × Coursera (10-Course Specialization)',
-    subline: 'Verify ID: DAKQR4MR5TOW • Front-End & Back-End',
-    summary:
-      'Completed Meta’s 10-course full-stack specialization covering HTML, CSS, JavaScript, Version Control, React Basics, Advanced React, Python, Back-End Databases, Django Web Framework, and APIs.',
-  },
-  {
-    period: '2025 — 2026',
-    title: 'AI, Full-Stack & Core Systems Projects',
-    organization: 'HackWithHyderabad National Finalist (ScarTrace) • Kaalachakra • Emotion-Aware AI • MERN & OS',
-    subline: 'National Hackathon Finalist • Three.js/WebGL2 • Hindsight Memory • UCI SECOM • TensorFlow',
-    summary:
-      'Built ScarTrace as a National Finalist project for the HackWithHyderabad national hackathon (25/25 benchmark, 3-hop Hindsight memory, UCI SECOM wafer drift, Q-learning, Groq + 5-agent mesh), Kaalachakra (deterministic 60 Hz Three.js/WebGL2 courtyard puzzle, 23 automated tests), Emotion-Aware Learning Assistant (86% BiLSTM + Gemini), Smart Parking MERN + QR booking, TaskFlow FastAPI JWT/RBAC, PulseOS process classifier, Real Estate Java 17/MS SQL, 8086 CPU Simulator, EliteVideo DBMS, IPL Analyzer, and C Systems.',
-  },
 ];
 
 export const EDUCATION_ITEMS: EducationItem[] = [

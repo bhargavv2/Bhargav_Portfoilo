@@ -33,9 +33,9 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 |---|---|
 | ![BathSafe Dashboard](public/dashboards/bathsafe-dashboard.png) | ![ScarTrace Console](public/dashboards/scartrace-console.png) |
 
-| KAALACHAKRA — Title & 3D Festival Gallery | KAALACHAKRA — Four-Season Courtyard Harmony |
+| KAALACHAKRA — Festival City Arcade Lobby | KAALACHAKRA — Onam Boat Rush & Modes |
 |---|---|
-| ![Kaalachakra Title](public/dashboards/kaalachakra-opening.png) | ![Kaalachakra Chapter III](public/dashboards/kaalachakra-chapter3.png) |
+| ![Kaalachakra Arcade Lobby](public/dashboards/kaalachakra-opening.png) | ![Kaalachakra Onam Boat Rush](public/dashboards/kaalachakra-onam.png) |
 
 ---
 
@@ -64,8 +64,8 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 | **CostPilot** ★ | Cloud & DevOps | Multi-region AWS FinOps scanner, Go `hclwrite` AST + `moved{}` refactor, pre-PR `k6` P99 latency gate, 90d VPC/CloudTrail/Route53 dependency graph, Gemini Free + rules AWS Improvement AI Chatbot (`/api/chat`, 500-entry LRU cache), and 67 tests | [Repo](https://github.com/bhargavv2/CostPilot) · [Live Demo](https://cost-pilot-coral.vercel.app/) |
 | **BathSafe** ★ | Cloud & DevOps | 68-resource AWS Serverless Terraform platform (`$8.25/mo` for 1,000 elders — 95% cost cut) with React 19 EN/HI/TE Web Push PWA, EventBridge timers, DynamoDB + KMS, ESP32/Uno CO & motion sensors, Raspberry Pi USB gateway, and `4,436 req/sec` load benchmark | [Repo](https://github.com/bhargavv2/bathsafe) · [Live Demo](https://bathsafe-msdo.vercel.app/) |
 | **ScarTrace** ★ | AI & ML | **Finalist project built for HackWithHyderabad national hackathon** — autonomous supply-chain risk & quality engine pairing FastAPI + Next.js 14, Hindsight Cloud 3-hop memory, UCI SECOM (590-sensor) & NASA IGBT telemetry drift scoring, SQLite temporal policy gates, Q-learning, Groq LLMs, and `25/25` benchmark accuracy | [Repo](https://github.com/bhargavv2/scartrace) · [Live Demo](https://scartrace.vercel.app) |
-| **KAALACHAKRA** ★ | Full Stack | Deterministic 60 Hz Three.js/WebGL2 temporal-echo 3D courtyard puzzle inspired by Holi, Diwali, Sankranti & Onam with live BFS path coach, Canvas 2D fallback, Web Audio synthesis, and 23 Vitest + Playwright E2E tests | [Repo](https://github.com/bhargavv2/kaalachakra) · [Live Demo](https://kaalachakra-chi.vercel.app) |
-| **KubeHeal AI** ★ | Cloud & DevOps | Self-healing K3s remediation in ~90s via real-time crash watcher, PII/secret redaction, Amazon Bedrock diagnostics, 6-layer AST guardrails, and ArgoCD GitOps PRs | Local Build (`/projects/kubeheal-ai`) |
+| **KAALACHAKRA** ★ | Full Stack | 120 Hz elder-and-family-friendly 3D Festival City Arcade across Holi, Diwali, Sankranti & Onam (3 lanes) with Login, Solo & 2–4P Local Multiplayer Podiums, 4-Step Practice Warm-up, 🔥 2× Fever Rush, PNG Score Cards, WebGL2 + Canvas 2D fallback, stateless edge caching (100+ users), and 11 Vitest + Playwright tests | [Repo](https://github.com/bhargavv2/kaalachakra) · [Live Demo](https://kaalachakra-chi.vercel.app) |
+| **KubeHeal AI** | Cloud & DevOps | Self-healing K3s remediation in ~90s via real-time crash watcher, PII/secret redaction, Amazon Bedrock diagnostics, 6-layer AST guardrails, and ArgoCD GitOps PRs | Local Build (`/projects/kubeheal-ai`) |
 | **AWS Private Image Processor** ★ | Cloud & DevOps | 25-resource zero-SSH private Terraform VPC processing 11+ file formats with S3 Gateway Endpoints, SSM Session Manager, and ~60s ASG self-healing | [Repo](https://github.com/bhargavv2/Aws-Private-Image-Processor) |
 | **Emotion-Aware Learning Assistant** ★ | AI & ML | 86%-accuracy TensorFlow BiLSTM emotion classifier across 5 emotions paired with Google Gemini adaptive study coaching and a 3-chart Streamlit analytics UI | [Repo](https://github.com/bhargavv2/Emotion-Aware-Learning-Assistant) |
 | **Smart Parking Slot Booking** | Full Stack | Full-stack MERN parking reservation platform with live slot availability, QR code passes, auth, and admin console | [Repo](https://github.com/bhargavv2/Smart-Parking-Slot-Booking) |
