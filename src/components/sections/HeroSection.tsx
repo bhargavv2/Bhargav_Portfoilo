@@ -1,5 +1,6 @@
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Trophy } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { GitHubIcon, LinkedInIcon } from '../Icons';
 import { PROFILE } from '../../data/profile';
 
@@ -25,17 +26,27 @@ export function HeroSection() {
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         className="container mx-auto max-w-4xl flex flex-col items-center text-center relative z-10"
       >
-        <a
-          href="#certifications"
-          className="inline-flex items-center gap-2.5 rounded-full border border-white/[0.14] bg-black/60 backdrop-blur-xl hover:border-white/30 hover:bg-white/[0.06] px-4 py-1.5 font-mono text-[0.68rem] tracking-[0.16em] text-zinc-200 mb-8 transition-all shadow-[0_0_28px_rgba(255,255,255,0.05)]"
-        >
-          <img
-            src="/aws-saa-badge.png"
-            alt="AWS Certified Solutions Architect Badge"
-            className="w-4 h-4 object-contain"
-          />
-          <span>{PROFILE.eyebrow}</span>
-        </a>
+        <div className="flex flex-wrap items-center justify-center gap-3 mb-8">
+          <a
+            href="#certifications"
+            className="inline-flex items-center gap-2.5 rounded-full border border-white/[0.14] bg-black/60 backdrop-blur-xl hover:border-white/30 hover:bg-white/[0.06] px-4 py-1.5 font-mono text-[0.68rem] tracking-[0.16em] text-zinc-200 transition-all shadow-[0_0_28px_rgba(255,255,255,0.05)]"
+          >
+            <img
+              src="/aws-saa-badge.png"
+              alt="AWS Certified Solutions Architect Badge"
+              className="w-4 h-4 object-contain"
+            />
+            <span>{PROFILE.eyebrow}</span>
+          </a>
+
+          <Link
+            to="/projects/scartrace"
+            className="inline-flex items-center gap-2 rounded-full border border-white/[0.14] bg-black/60 backdrop-blur-xl hover:border-white/30 hover:bg-white/[0.06] px-4 py-1.5 font-mono text-[0.68rem] tracking-[0.16em] text-zinc-200 transition-all shadow-[0_0_28px_rgba(255,255,255,0.05)]"
+          >
+            <Trophy className="w-3.5 h-3.5 text-amber-300 shrink-0" />
+            <span>{PROFILE.hackathonBadge}</span>
+          </Link>
+        </div>
 
         <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] font-bold tracking-[-0.04em] leading-[1.02] text-white">
           {PROFILE.name}

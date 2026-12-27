@@ -1,6 +1,6 @@
 # Bhargav Tanguturi — Developer Portfolio
 
-Personal portfolio for **Bhargav Tanguturi** (`@bhargavtanguturi`), B.Tech CSE (Cloud Computing) student at **SRM University-AP** and **AWS Certified Solutions Architect – Associate**, showcasing Cloud/DevOps platforms, AI/ML applications, full-stack web apps, and systems engineering projects.
+Personal portfolio for **Bhargav Tanguturi** (`@bhargavtanguturi`), B.Tech CSE (Cloud Computing) student at **SRM University-AP**, **AWS Certified Solutions Architect – Associate**, and **HackWithHyderabad National Finalist**, showcasing Cloud/DevOps platforms, AI/ML applications, full-stack web apps, and systems engineering projects.
 
 - **Live Deployment:** [bhargav-portfolio-nine-theta.vercel.app](https://bhargav-portfolio-nine-theta.vercel.app)
 - **GitHub:** [github.com/bhargavv2](https://github.com/bhargavv2)
