@@ -185,12 +185,12 @@ export const CERTIFICATIONS: CertificationItem[] = [
 export const ACHIEVEMENTS: AchievementItem[] = [
   {
     badge: 'National Finalist',
-    eyebrow: 'NATIONAL HACKATHON • HACKWITHHYDERABAD',
+    eyebrow: 'HACKWITHHYDERABAD • HELD AT MICROSOFT OFFICE',
     title: 'HackWithHyderabad — National Finalist',
-    subtitle: 'Finalist project built for the HackWithHyderabad national hackathon · ScarTrace',
+    subtitle: 'Selected among Top 50 groups out of 22,000+ registered participants · Finalist project: ScarTrace',
     description:
-      'Became a National Finalist at HackWithHyderabad by building ScarTrace, an autonomous multi-agent supply-chain quality and risk intelligence platform pairing Hindsight Cloud 3-hop persistent memory, UCI SECOM wafer telemetry drift scoring, temporal policy gates, contextual bandit Q-learning, and a 5-agent Band AI mesh achieving 25/25 counterfactual accuracy.',
-    tags: ['National Finalist', 'HackWithHyderabad', 'ScarTrace', 'Agentic AI', '25/25 Benchmark'],
+      'Selected among the Top 50 finalist teams out of 22,000+ registered participants for the HackWithHyderabad national hackathon held at the Microsoft Office. Built ScarTrace, an autonomous multi-agent supply-chain quality and risk intelligence platform pairing Hindsight Cloud 3-hop persistent memory, UCI SECOM wafer telemetry drift scoring, temporal policy gates, contextual bandit Q-learning, and a 5-agent Band AI mesh achieving 25/25 counterfactual accuracy.',
+    tags: ['Top 50 / 22,000+ Registered', 'Held at Microsoft Office', 'National Finalist', 'ScarTrace', 'Agentic AI'],
     projectPath: '/projects/scartrace',
     githubUrl: 'https://github.com/bhargavv2/scartrace',
     demoUrl: 'https://scartrace.vercel.app',
