@@ -59,12 +59,12 @@ export const PROJECTS: ProjectItem[] = [
   {
     slug: 'costpilot',
     title: 'CostPilot',
-    eyebrow: 'AUTONOMOUS CLOUD FINOPS',
-    tagline: 'Multi-region AWS FinOps, Well-Architected GitOps & Gemini AI Advisor platform',
+    eyebrow: 'AUTONOMOUS CLOUD FINOPS • NEXT.JS 15',
+    tagline: 'Multi-region AWS FinOps, PostgreSQL RLS, Go AST GitOps & Prometheus/OTel platform',
     description:
-      'Multi-region AWS cost scanner with Go hclwrite AST + moved{} refactoring, pre-PR k6 P99 gating, 90d dependency graph, Gemini AI Chatbot, and 67 automated tests.',
+      'Upgraded Next.js 15.5.31 + PostgreSQL RLS + Redis Lua AWS FinOps engine with Go hclwrite AST + moved{}, pre-PR k6 P99 gate, 90d graph, Gemini AI Chatbot (-75.8% P99 tail latency), and 78 automated tests.',
     summary:
-      'Multi-tenant AWS cost optimization & Well-Architected GitOps platform featuring a Google Gemini Free + rules AWS Improvement Chatbot (/api/chat, 500-entry LRU cache), Go hclwrite AST & moved{} refactorer, pre-PR k6 P99 latency gate, 90-day VPC/CloudTrail/Route53 dependency graph, 6-table PostgreSQL across 16 Next.js routes, and 67 automated tests.',
+      'Multi-tenant AWS FinOps & Well-Architected GitOps platform running Next.js 15.5.31 (18 App/API routes), transaction-local PostgreSQL RLS, endpoint-specific Redis Lua rate limits, OpenTelemetry + protected Prometheus /api/metrics + Grafana, streaming Gemini Free + rules AI Chatbot (-63.3% to -75.8% P99 reduction to 344–522ms at 500 VUs across 176,176 verified k6 reqs), Go hclwrite AST + moved{}, pre-PR k6 P99 gate, 90d dependency graph, and 78 tests + 5 trap benchmarks.',
     category: 'Cloud & DevOps',
     featured: true,
     starred: true,
@@ -82,7 +82,7 @@ export const PROJECTS: ProjectItem[] = [
       {
         title: 'AWS Improvement AI Chatbot (Gemini Free + Smart Rules)',
         caption:
-          'Streaming ChatGPT-style advisor drawer (/api/chat) backed by Google Gemini Free API + deterministic rules engine, 500-entry LRU cache, Clear Chat, scope guard, and live secret redaction.',
+          'Streaming advisor drawer (/api/chat) backed by Google Gemini Free API + rules engine, 500-LRU cache, scope guard, live redaction, and 500-VU GC tuning (-75.8% P99 to 344ms).',
         image: '/dashboards/costpilot-chatbot.png',
       },
       {
@@ -91,48 +91,54 @@ export const PROJECTS: ProjectItem[] = [
           'Evaluates Cost, Performance, Reliability, and Security upgrades (-58.5% spend reduction, 96/100 Well-Architected Score) with Terraform PR generation.',
         image: '/dashboards/costpilot-architecture.png',
       },
+      {
+        title: '9-Layer Production Architecture (RLS, Redis Lua, OTel & Go AST)',
+        caption:
+          'End-to-end 9-layer control plane pairing Redis Lua rate limits, Next.js 15 + OTel/Prometheus, 50x batched CloudWatch scanner, PostgreSQL RLS, 90d graph, Go AST moved{}, and pre-PR k6 P99 gates.',
+        image: '/dashboards/costpilot-system-architecture.svg',
+      },
     ],
-    badges: ['Terraform', 'Go AST & k6', 'Gemini AI Chatbot', 'Amazon Bedrock', 'Next.js', 'PostgreSQL'],
+    badges: ['Next.js 15 & RLS', 'Go AST & k6', 'Redis Lua & OTel', 'Gemini Chatbot', 'PostgreSQL', '78 Tests'],
     highlights: [
       {
         number: '01',
-        title: 'Go HCL AST Refactor & Pre-PR k6 P99 Gate',
+        title: '176k-Req Verified P99 & Tail Optimization',
         description:
-          'Go hclwrite mutates nested module attributes cleanly with deduplicated moved{} blocks, while an ephemeral Terraform + Grafana k6 harness aborts any resize PR degrading P99 > 5%.',
+          'CPU-profiled at 500 VUs, fixing dead JSON serialization & O(N) trace ring shifts to slash /api/chat P99 from 1,423ms to 344–522ms (-75.8%), verified across 176,176 k6 requests with 0 HTTP 5xx.',
       },
       {
         number: '02',
-        title: 'AWS Improvement AI Chatbot & 90d Graph',
+        title: 'PostgreSQL RLS, Redis Lua & Zero-Trust Auth',
         description:
-          'Streaming Gemini Free + rules chatbot (/api/chat, 500-LRU cache) plus 90-day VPC/CloudTrail/Route53 dependency proofs blocking warm-standby/cron deletions and Cross-AZ/NAT traps.',
+          'Enforces transaction-local SET LOCAL PostgreSQL RLS, atomic SET NX EX single-use reset tokens (1/10 race win, 9/10 HTTP 409), AES-256-GCM Role ARNs, per-upstream CircuitBreakers, and 0 critical CVEs.',
       },
       {
         number: '03',
-        title: '10k-User Security & 67 Automated Tests',
+        title: 'Go HCL AST, 90d Graph, OTel & 78 Tests',
         description:
-          'AES-256-GCM Role ARN encryption, NextAuth 8h JWT + RBAC, sliding-window DDoS limiter, Kubernetes HPA (3–50 pods), encrypted DR backups, and 67 Python + Go + TS tests.',
+          'Go hclwrite + moved{} AST refactor, 50x CloudWatch GetMetricData batching, 90d VPC/CloudTrail/Route53 DeletionProof, OTel W3C traces + Prometheus /api/metrics, and 78 unit tests + 5/5 trap benchmarks.',
       },
     ],
     problemStatement:
-      'Multi-region AWS accounts accumulate idle EC2, EBS, EIP, NAT Gateway, and RDS waste as well as Cross-AZ/NAT egress traps, while letting LLMs directly rewrite HCL or downsize latency-sensitive tiers risks state destruction and outages.',
+      'Multi-region AWS accounts suffer Cross-AZ/NAT egress traps and idle compute waste, while production FinOps control planes must enforce strict multi-tenant isolation, single-use auth guarantees, and low P99 tail latency under load before touching stateful Terraform.',
     solutionIdea:
-      'Combine a Gemini + Bedrock AI layer and 90-day dependency graph with a deterministic Go hclwrite AST + moved{} refactorer, pre-PR ephemeral k6 P99 verification, and AES-256-GCM/RBAC security — terraform apply executes strictly post-merge.',
+      'Pair PostgreSQL Row-Level Security, atomic Redis Lua limits/reset locks, and OTel/Prometheus observability in Next.js 15.5.31 with a 90d dependency graph, Go hclwrite AST + moved{} refactorer, pre-PR k6 P99 gate, and 78 automated tests.',
     techGroups: [
-      { category: 'Cloud, Go & Load', items: ['Terraform 1.5+', 'Go hclwrite AST (moved{})', 'Grafana k6 P99 Harness', 'Kubernetes HPA (3–50 pods)'] },
-      { category: 'AI, Chatbot & Graph', items: ['Google Gemini Free API', 'Amazon Bedrock (Claude)', '90d Dependency Graph', '67 Tests (Py + Go + TS)'] },
-      { category: 'Web, DB & Security', items: ['Next.js 14 (16 Routes)', 'PostgreSQL (6 Tables)', 'AES-256-GCM / scrypt / RBAC', 'Sliding-Window DDoS Limiter'] },
+      { category: 'Cloud, Go & Load', items: ['Terraform 1.5+ (moved{})', 'Go hclwrite AST', 'Grafana k6 P99 Gate (176k Reqs)', 'K8s HPA (3–50), PDB & NetworkPolicy'] },
+      { category: 'AI, Telemetry & Scanner', items: ['Gemini Free + Bedrock (Redacted)', 'OTel Traceparent + Prometheus /api/metrics', '50x Batched CloudWatch + 90d Graph', '78 Tests (29 TS + 27 Agent + 18 Scan + 4 Go)'] },
+      { category: 'Web, DB & Security', items: ['Next.js 15.5.31 (18 Routes, 0 Crit CVE)', 'PostgreSQL RLS + CTE + pg_dump DR', 'Redis Lua + SET NX Reset (409 Race)', 'CircuitBreaker + AES-256-GCM + scrypt'] },
     ],
     architecture: [
-      'Multi-Region Scanner & Adversarial Benchmark: Read-only Boto3 sweep (AssumeRole ExternalId) + Cross-AZ & NAT Gateway S3 egress trap detectors feeding 6 PostgreSQL tables across 16 Next.js routes.',
-      '90-Day Dependency Graph & Chatbot (/api/chat): Pre-LLM DeletionProof blocks warm-standby DBs and monthly batch nodes; Gemini Free + rules chatbot answers FinOps questions with 500-entry LRU caching.',
-      'Go hclwrite AST + Pre-PR k6 P99 Gate: Mutates nested .tf attributes cleanly with moved{} blocks and replays traffic against ephemeral staging to abort PRs if P99 regresses > 5%.',
-      'Defense-in-Depth & 10k-User Scale: AES-256-GCM Role ARN encryption, salted scrypt + 8h HttpOnly JWT RBAC, DDoS rate limiting, Kubernetes HPA (3–50 pods), and encrypted pg_dump DR scripts.',
+      'Edge, Auth & Multi-Replica Race Defense: Salted scrypt + OAuth, atomic Redis SET NX EX & used_reset_tokens blocking parallel replay (HTTP 409), Redis Lua fail-closed limits, and AES-256-GCM Role ARNs.',
+      'Next.js 15 Control Plane & OTel/Prometheus: 18 App/API routes with CircuitBreaker + full-jitter retries, W3C traceparent, Bearer-protected /api/metrics, Grafana dashboard, and GC-tuned /api/chat (-75.8% P99).',
+      '50x Scanner & PostgreSQL RLS: 6-region bounded fanout batching 50 instances per CloudWatch GetMetricData call, Cross-AZ ($0.02/GB) & NAT S3 ($0.045/GB) traps, and transaction-local SET LOCAL PostgreSQL RLS.',
+      '90d Graph, Go hclwrite AST & k6 Gate: O(deg(v)) DeletionProof blocks warm-standby/cron deletes pre-LLM; Go mutates nested .tf blocks in place with moved{}; ephemeral Terraform + k6 aborts if P99 regresses > 5%.',
     ],
     workflow: [
-      'Scanner sweeps multi-region AWS resources, detects Cross-AZ/NAT traps, and builds 90-day VPC/CloudTrail/Route53 dependency proofs before querying Bedrock/Gemini.',
-      'Users query the AWS Improvement Chatbot while the scope guard and redactor mask ARNs, keys, IPs, and URIs before Gemini or deterministic fallback.',
-      'Go hclwrite AST mutates target HCL blocks with moved{} safety and spins up ephemeral Terraform + k6 staging to enforce P99 <= +5%.',
-      'Agent opens a human-reviewed Terraform PR with rollback notes; merging triggers GitHub Actions terraform apply and updates PostgreSQL audit logs.',
+      'Scanner sweeps 6 AWS regions with 50x batched CloudWatch metrics, flags Cross-AZ/NAT traps, and persists multi-tenant findings behind PostgreSQL RLS.',
+      '90-day VPC/CloudTrail/Route53 DeletionProof blocks standby/batch deletions pre-LLM; sanitized signals route to Bedrock/Gemini and the streaming /api/chat advisor.',
+      'Go hclwrite AST mutates target HCL blocks with deduplicated moved{} blocks while ephemeral Terraform + Grafana k6 enforces P99 <= +5% before PR creation.',
+      'Human approves the Terraform PR with plan diff and k6 metrics; merge triggers GitHub Actions terraform apply and updates audit/Prometheus telemetry.',
     ],
   },
   {
@@ -235,12 +241,12 @@ export const PROJECTS: ProjectItem[] = [
   {
     slug: 'scartrace',
     title: 'ScarTrace',
-    eyebrow: 'HACKWITHHYDERABAD NATIONAL FINALIST • MULTI-AGENT AI',
-    tagline: 'Finalist project built for HackWithHyderabad national hackathon — autonomous supply-chain risk & multi-hop memory intelligence',
+    eyebrow: 'HACK WITH HYDERABAD FINALIST • MULTI-AGENT AI',
+    tagline: 'Top 50 / 22,000 finalist at Hack With Hyderabad (Microsoft Office) — 0.9908 F1 multi-agent supply-chain & memory intelligence',
     description:
-      'Finalist project built for the HackWithHyderabad national hackathon. Pairs Hindsight Cloud 3-hop memory, UCI SECOM (590-sensor) drift scoring, temporal policy gates, Q-learning, and Groq LLMs (25/25 benchmark).',
+      'Finalist project built for Hack With Hyderabad (hosted at Microsoft Office, Hyderabad). Achieves 0.9908 F1 (100% recall, 98.75% accuracy) across a 780-scenario eval suite, 1.0000 hybrid NLI hallucination detection, calibrated entity resolution, Groq dual-model LLMs, and 24 pytest tests.',
     summary:
-      'Finalist project built for the HackWithHyderabad national hackathon — an autonomous supply-chain quality & risk intelligence platform built with FastAPI + Next.js 14 (15 pytest tests), Hindsight Cloud multi-hop persistent memory, real UCI SECOM (1,567 rows, 590 sensors) & NASA IGBT aging telemetry, SQLite temporal policy gates, contextual bandit Q-learning, and a 5-agent Band AI mesh.',
+      'Finalist project built for Hack With Hyderabad (Top 50 teams among 22,000 participants, Microsoft Office, Hyderabad) — autonomous multi-agent supply-chain quality & risk intelligence platform pairing FastAPI + Next.js 14 (24 pytest tests), Hindsight Cloud 3-hop persistent memory, calibrated fuzzy/evidence entity resolution (>=0.88 auto / 0.62–0.88 REVIEW escalation), hybrid deterministic + NLI hallucination detection (1.0000 F1 across 120 scenarios), UCI SECOM (1,567×590) & NASA IGBT telemetry, SQLite temporal policy gates, idempotent Q-learning, Groq dual-model reasoning, and a human-locked 5-agent Band AI mesh achieving 0.9908 F1 across held-out 240-scenario evaluation splits.',
     category: 'AI & ML',
     featured: true,
     starred: true,
@@ -250,53 +256,59 @@ export const PROJECTS: ProjectItem[] = [
     previewImage: '/dashboards/scartrace-console.png',
     dashboardGallery: [
       {
-        title: 'ScarTrace Inspection Console & Guided Workflow',
+        title: 'ScarTrace Inspection Console & Accuracy / Learning Suite',
         caption:
-          'Finalist build from the HackWithHyderabad national hackathon: live Next.js 14 console on Vercel with auto-detected PDF/CSV Certificate-of-Conformance upload, 3-tier inspection depth, 3-hop supplier trace, and 25/25 benchmark validation.',
+          'Live Next.js 14 console featuring PDF/CSV CoC ingestion, interactive Extended Stress Screen (PASS/FAIL), human sign-off lock, 3-hop supplier graph, and 780-scenario Accuracy & Learning telemetry.',
         image: '/dashboards/scartrace-console.png',
       },
+      {
+        title: '4-Tier Autonomous Supply-Chain & Memory Architecture',
+        caption:
+          'End-to-end 4-tier pipeline: HTTP 400 validation & prompt-injection redaction, calibrated entity resolution + Hindsight memory + SECOM/Groq evaluation, temporal policy/hybrid NLI grounding, and human-locked 5-agent Band mesh.',
+        image: '/dashboards/scartrace-architecture.jpg',
+      },
     ],
-    badges: ['National Finalist', 'HackWithHyderabad', 'FastAPI & Next.js 14', 'Hindsight Memory', 'Groq LLMs', 'Q-Learning', 'UCI SECOM'],
+    badges: ['National Finalist', '0.9908 F1 (780 Eval)', 'Hybrid NLI 1.00 F1', 'Hindsight Memory', 'Groq Dual LLM', '24 Pytest'],
     highlights: [
       {
         number: '01',
-        title: 'HackWithHyderabad Finalist • 25/25 Accuracy',
+        title: '0.9908 F1 Across 780 Scenarios & 24 Tests',
         description:
-          'Finalist project built for the HackWithHyderabad national hackathon; achieves 25/25 counterfactual accuracy catching 20/20 risky shipments (100% recall) and approving 5/5 clean lots.',
+          'Top 50 / 22,000 Hack With Hyderabad finalist (Microsoft Office). 5-Agent ScarTrace hits 0.9908 F1 (98.75% accuracy, 100% policy-trap block, 1.89ms det. P50) on held-out & independent 240-case splits, outperforming single-agent (0.9655) & rules (0.8926), with 24/24 pytest passing.',
       },
       {
         number: '02',
-        title: '3-Hop Memory, Policy Gate & Q-Learning',
+        title: 'Hybrid NLI Detector & Entity Calibration',
         description:
-          'Resolves Vendor -> Parent Group -> Factory Line genealogy in Hindsight Cloud, enforces SQLite temporal policies, and updates strategy weights atomically.',
+          'Hybrid deterministic + NLI hallucination verifier achieves 1.0000 F1 across 120 scenarios (0.0126ms avg), while calibrated entity resolution (>=0.88 auto / 0.62–0.88 REVIEW) & fail-closed memory guards prevent silent false releases.',
       },
       {
         number: '03',
-        title: 'Real Wafer Telemetry & 5-Agent Mesh',
+        title: '105 Injections Blocked, 100x Replay Guard & SECOM OOF',
         description:
-          'Scores UCI SECOM (1,567 rows, 590 sensors) & NASA IGBT drift alongside Groq dual models (gpt-oss-120b -> qwen3-32b), PII redaction, and 15 pytest checks.',
+          'Passes 105 prompt-injection & tool-smuggling attacks, blocks 100/100 concurrent duplicate Q-learning updates via SQLite BEGIN IMMEDIATE, validates 5-fold OOF UCI SECOM (1,567×590) + NASA IGBT, and runs Groq gpt-oss-120b/20b.',
       },
     ],
     problemStatement:
-      'Stateless quality checks miss hidden sub-tier factory links, superseded policy rules, and gradual wafer telemetry drift inside Certificate-of-Conformance PDFs.',
+      'Stateless quality checks miss hidden sub-tier factory links, unmapped corporate aliases, prompt-smuggling CoC PDFs, LLM factual hallucinations, and superseded policy rules.',
     solutionIdea:
-      'Pair Hindsight Cloud multi-hop memory and real UCI SECOM/NASA telemetry drift scoring with deterministic SQLite temporal policy gates, atomic Q-learning feedback, and a 5-agent verification pipeline.',
+      'Unite Hindsight Cloud 3-hop memory and calibrated entity resolution with deterministic SQLite temporal policy gates, 1.0000-F1 hybrid NLI claim verification, atomic Q-learning, fail-closed REVIEW escalation, and a human-locked 5-agent mesh.',
     techGroups: [
-      { category: 'AI, Memory & Policy', items: ['Hindsight Cloud (retain/recall)', 'Groq (gpt-oss-120b / qwen3-32b)', 'Contextual Bandit Q-Learning', 'SQLite Temporal Policy Gate'] },
-      { category: 'Telemetry & Safety', items: ['UCI SECOM (1,567×590)', 'NASA PCoE IGBT Dataset', 'PyPDF CoC Redaction', '5-Agent Band AI Mesh'] },
-      { category: 'Backend & Console', items: ['Python FastAPI', 'Pytest (15 Tests)', 'Next.js 14 & TypeScript', 'Vercel Serverless Engine'] },
+      { category: 'AI, Memory & Grounding', items: ['Hindsight Cloud (retain/recall/reflect)', 'Groq (gpt-oss-120b -> gpt-oss-20b)', 'Hybrid NLI Claim Verifier (1.00 F1)', 'Calibrated Entity Resolution'] },
+      { category: 'Telemetry, Policy & RL', items: ['UCI SECOM (1,567×590, 5-Fold OOF)', 'NASA PCoE IGBT Aging', 'SQLite Temporal Policy Gate + RBAC', 'Atomic Idempotent Q-Learning'] },
+      { category: 'Eval, Security & Web', items: ['780-Scenario Eval + 105 Adversarial Suite', '24 Pytest Tests & CircuitBreaker', 'Python FastAPI + Next.js 14', 'Vercel Live Deployment'] },
     ],
     architecture: [
-      'Ingestion & Redaction Engine: FastAPI + PyPDF parses shipment CoC PDFs/CSVs while Memory Defense strips PII and credentials before memory recall.',
-      'Multi-Hop Memory & Temporal Gate: Hindsight Cloud traces 3-hop supplier ownership to underlying factory lines while SQLite enforces non-waivable active policies.',
-      'Telemetry & Dual-Model Reasoning: Scores UCI SECOM 590-sensor drift & NASA IGBT profiles, routed to Groq dual models with safe REVIEW escalation if upstream is unavailable.',
-      'Contextual Bandit & 5-Agent Mesh: Atomic SQLite Q-learning adjusts follow-up inspection checks while 5 specialist Band AI agents coordinate @mention handoffs.',
+      'Tier 1 — Boundary Validation & Sanitization: /ingest-doc rejects non-shipment files (HTTP 400), scrubs PII/secrets/105 prompt-injection attacks via sanitize_for_memory(), and locks canonical SHA-256 hashes.',
+      'Tier 2 — Parallel Intelligence: Calibrated entity resolution (>=0.88 auto / 0.62–0.88 REVIEW), Hindsight 3-hop memory with tenant-isolated TTL cache, UCI SECOM + NASA IGBT telemetry, and Groq dual-model reasoning behind a CircuitBreaker.',
+      'Tier 3 — Deterministic Policy & Hybrid NLI Grounding: Enforces active vs. superseded SQLite policies, runs deterministic + NLI claim verification (1.0000 F1 on 120 cases), and propagates live Extended Stress Screen states.',
+      'Tier 4 — Human Sign-Off Lock & Idempotent Q-Learning: Locks the 5-agent Band AI mesh until Final Human Sign-Off, rejects duplicate Q-updates (409 Conflict, 100/100 concurrency pass), and syncs Knowledge Pages via hindsight_outbox.',
     ],
     workflow: [
-      'Upload or select a shipment CoC PDF/CSV and choose Light, Normal, or Deep inspection depth.',
-      'System resolves 3-hop supplier genealogy via Hindsight Cloud and checks active SQLite temporal safety rules.',
-      'UCI SECOM / IGBT drift scorer and 5-agent reasoning evaluate counterfactual risks against Memory OFF vs. Memory ON.',
-      'Quality engineer records final sign-off and +1/-1 outcome feedback to update bandit Q-scores and Hindsight Knowledge Pages.',
+      'Upload CoC PDF/CSV at /ingest-doc (rejects non-shipments with HTTP 400), sanitize PII/injections, and optionally toggle Step 2 Extended Stress Screen (Not Performed / PASS / FAIL).',
+      'System runs calibrated entity resolution + 3-hop Hindsight memory trace alongside UCI SECOM/IGBT drift scoring, temporal policy checks, and hybrid NLI claim grounding.',
+      'Compare identical-hash Memory OFF vs. Memory ON counterfactual outcomes while adversarial/schema guards fail closed to REVIEW on uncertain aliases or unavailable memory.',
+      'Step 3 Final Human Sign-Off unlocks the 5-agent Band AI mesh handoff and persists idempotent Q-learning strategy feedback to SQLite & Hindsight Knowledge Pages.',
     ],
   },
   {

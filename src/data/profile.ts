@@ -189,8 +189,8 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     title: 'Hack With Hyderabad — National Finalist',
     subtitle: 'Top 50 teams among 22,000 participants at Hack With Hyderabad, hosted at Microsoft Office, Hyderabad · ScarTrace',
     description:
-      'Selected in the Top 50 teams among 22,000 participants at Hack With Hyderabad, hosted at Microsoft Office, Hyderabad. Built ScarTrace, an autonomous multi-agent supply-chain quality and risk intelligence platform pairing Hindsight Cloud 3-hop persistent memory, UCI SECOM wafer telemetry drift scoring, temporal policy gates, contextual bandit Q-learning, and a 5-agent Band AI mesh achieving 25/25 counterfactual accuracy.',
-    tags: ['Top 50 / 22,000 Participants', 'Microsoft Office, Hyderabad', 'National Finalist', 'ScarTrace', 'Agentic AI'],
+      'Selected in the Top 50 teams among 22,000 participants at Hack With Hyderabad, hosted at Microsoft Office, Hyderabad. Built ScarTrace, an autonomous multi-agent supply-chain quality & memory platform pairing Hindsight Cloud 3-hop memory, calibrated entity resolution, UCI SECOM telemetry, temporal policy gates, hybrid NLI hallucination verification (1.0000 F1), idempotent Q-learning, and a 5-agent Band AI mesh achieving 0.9908 F1 across a 780-scenario evaluation suite.',
+    tags: ['Top 50 / 22,000 Participants', 'Microsoft Office, Hyderabad', 'National Finalist', 'ScarTrace', '0.9908 F1 (780 Eval)'],
     projectPath: '/projects/scartrace',
     githubUrl: 'https://github.com/bhargavv2/scartrace',
     demoUrl: 'https://scartrace.vercel.app',

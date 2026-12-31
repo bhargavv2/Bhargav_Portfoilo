@@ -29,9 +29,13 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 |---|---|
 | ![KubeHeal AI Dashboard](public/dashboards/kubeheal-dashboard.png) | ![Emotion-Aware Analytics](public/dashboards/emotion-3.png) |
 
-| BathSafe — Live Safety & Sensor Dashboard | ScarTrace — Multi-Agent Quality Console |
+| BathSafe — Live Safety & Sensor Dashboard | CostPilot — 9-Layer Production Architecture |
 |---|---|
-| ![BathSafe Dashboard](public/dashboards/bathsafe-dashboard.png) | ![ScarTrace Console](public/dashboards/scartrace-console.png) |
+| ![BathSafe Dashboard](public/dashboards/bathsafe-dashboard.png) | ![CostPilot System Architecture](public/dashboards/costpilot-system-architecture.svg) |
+
+| ScarTrace — Inspection Console & Eval Suite | ScarTrace — 4-Tier Architecture |
+|---|---|
+| ![ScarTrace Console](public/dashboards/scartrace-console.png) | ![ScarTrace Architecture](public/dashboards/scartrace-architecture.jpg) |
 
 | KAALACHAKRA — Festival City Arcade Lobby | KAALACHAKRA — Onam Boat Rush & Modes |
 |---|---|
@@ -61,9 +65,9 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 
 | Project | Category | Summary | Links |
 |---|---|---|---|
-| **CostPilot** ★ | Cloud & DevOps | Multi-region AWS FinOps scanner, Go `hclwrite` AST + `moved{}` refactor, pre-PR `k6` P99 latency gate, 90d VPC/CloudTrail/Route53 dependency graph, Gemini Free + rules AWS Improvement AI Chatbot (`/api/chat`, 500-entry LRU cache), and 67 tests | [Repo](https://github.com/bhargavv2/CostPilot) · [Live Demo](https://cost-pilot-coral.vercel.app/) |
+| **CostPilot** ★ | Cloud & DevOps | Upgraded Next.js `15.5.31` (18 routes, 0 critical CVEs), transaction-local PostgreSQL RLS, Redis Lua rate limits, OTel + Prometheus `/api/metrics` + Grafana, Go `hclwrite` AST + `moved{}`, pre-PR `k6` P99 gate (`176,176` reqs), Gemini AI Chatbot (`-75.8%` P99 to `344ms` at 500 VUs), and `78` tests + `5` trap benchmarks | [Repo](https://github.com/bhargavv2/CostPilot) · [Live Demo](https://cost-pilot-coral.vercel.app/) |
 | **BathSafe** ★ | Cloud & DevOps | 68-resource AWS Serverless Terraform platform (`$8.25/mo` for 1,000 elders — 95% cost cut) with React 19 EN/HI/TE Web Push PWA, EventBridge timers, DynamoDB + KMS, ESP32/Uno CO & motion sensors, Raspberry Pi USB gateway, and `4,436 req/sec` load benchmark | [Repo](https://github.com/bhargavv2/bathsafe) · [Live Demo](https://bathsafe-msdo.vercel.app/) |
-| **ScarTrace** ★ | AI & ML | **Finalist project built for HackWithHyderabad national hackathon** — autonomous supply-chain risk & quality engine pairing FastAPI + Next.js 14, Hindsight Cloud 3-hop memory, UCI SECOM (590-sensor) & NASA IGBT telemetry drift scoring, SQLite temporal policy gates, Q-learning, Groq LLMs, and `25/25` benchmark accuracy | [Repo](https://github.com/bhargavv2/scartrace) · [Live Demo](https://scartrace.vercel.app) |
+| **ScarTrace** ★ | AI & ML | **Finalist project built for Hack With Hyderabad (Top 50 / 22,000 at Microsoft Office)** — autonomous multi-agent supply-chain & memory intelligence (`0.9908` F1 across `780` eval scenarios, `1.0000` F1 hybrid NLI, calibrated entity resolution, UCI SECOM OOF, `105` injections blocked, idempotent Q-learning, Groq dual LLM, and `24` pytest tests) | [Repo](https://github.com/bhargavv2/scartrace) · [Live Demo](https://scartrace.vercel.app) |
 | **KAALACHAKRA** ★ | Full Stack | 120 Hz elder-and-family-friendly 3D Festival City Arcade across Holi, Diwali, Sankranti & Onam (3 lanes) with Login, Solo & 2–4P Local Multiplayer Podiums, 4-Step Practice Warm-up, 🔥 2× Fever Rush, PNG Score Cards, WebGL2 + Canvas 2D fallback, stateless edge caching (100+ users), and 11 Vitest + Playwright tests | [Repo](https://github.com/bhargavv2/kaalachakra) · [Live Demo](https://kaalachakra-chi.vercel.app) |
 | **KubeHeal AI** | Cloud & DevOps | Self-healing K3s remediation in ~90s via real-time crash watcher, PII/secret redaction, Amazon Bedrock diagnostics, 6-layer AST guardrails, and ArgoCD GitOps PRs | Local Build (`/projects/kubeheal-ai`) |
 | **AWS Private Image Processor** ★ | Cloud & DevOps | 25-resource zero-SSH private Terraform VPC processing 11+ file formats with S3 Gateway Endpoints, SSM Session Manager, and ~60s ASG self-healing | [Repo](https://github.com/bhargavv2/Aws-Private-Image-Processor) |
@@ -90,7 +94,7 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 - **Databases:** PostgreSQL, SQL, DynamoDB
 
 ### Achievements (`#achievements`)
-- **Hack With Hyderabad — National Finalist (`2026`)**: Selected in the **Top 50 teams among 22,000 participants at Hack With Hyderabad, hosted at Microsoft Office, Hyderabad**. Built **ScarTrace**, an autonomous multi-agent supply-chain quality & risk intelligence platform achieving `25/25` counterfactual accuracy ([Repo](https://github.com/bhargavv2/scartrace) · [Live Demo](https://scartrace.vercel.app)).
+- **Hack With Hyderabad — National Finalist (`2026`)**: Selected in the **Top 50 teams among 22,000 participants at Hack With Hyderabad, hosted at Microsoft Office, Hyderabad**. Built **ScarTrace**, an autonomous multi-agent supply-chain & memory intelligence platform achieving `0.9908` F1 across `780` evaluation scenarios, `1.0000` F1 hybrid NLI hallucination detection, `105` injections blocked, and `24` pytest checks ([Repo](https://github.com/bhargavv2/scartrace) · [Live Demo](https://scartrace.vercel.app)).
 
 ### Education (`#education`)
 - **B.Tech in Computer Science & Engineering (Cloud Computing)** — SRM University-AP (`2024 — 2028`, **CGPA: 8.0**)
