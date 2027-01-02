@@ -27,6 +27,8 @@ export interface CertificationItem {
   description: string;
   credentialId?: string;
   verifyUrl?: string;
+  projectPath?: string;
+  projectLabel?: string;
   certificateImage: string;
   badgeImage?: string;
   year: string;
@@ -184,8 +186,10 @@ export const CERTIFICATIONS: CertificationItem[] = [
     eyebrow: 'WEMAKEDEVS × AWS BUILDER CENTER',
     title: 'Winter Hacks — Bharat Builds Tour',
     description:
-      'Awarded Certificate of Participation for building a project on AWS during Winter Hacks (Event 03 of the Bharat Builds Tour), an online hackathon by WeMakeDevs in collaboration with AWS Builder Center.',
+      'Built BathSafe — our 68-resource AWS Serverless & IoT elder bathroom safety and CO hazard platform — for Winter Hacks (Event 03 of the Bharat Builds Tour) by WeMakeDevs in collaboration with AWS Builder Center.',
     credentialId: 'PFTHNRXTP7',
+    projectPath: '/projects/bathsafe',
+    projectLabel: 'BathSafe',
     certificateImage: '/certs/wemakedevs-winter-hacks.jpg',
     year: 'Dec 2026 (17–20 Dec)',
     iconName: 'cloud',

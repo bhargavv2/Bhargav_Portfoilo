@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { ArrowUpRight, Award, Cloud, Code, Maximize2, Sparkles, Star } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, ArrowUpRight, Award, Cloud, Code, Maximize2, Sparkles, Star } from 'lucide-react';
 import { CERTIFICATIONS } from '../../data/profile';
 import { ImageLightbox } from '../ImageLightbox';
 import { SectionHeader } from '../SectionHeader';
@@ -119,17 +120,28 @@ export function CertificationsSection() {
 
                   <div className="px-6 py-4 border-t border-white/[0.06] flex items-center justify-between gap-2 font-mono text-xs text-zinc-500">
                     <span>{cert.year}</span>
-                    {cert.verifyUrl && (
-                      <a
-                        href={cert.verifyUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-zinc-300 hover:text-white transition-colors"
-                      >
-                        <span>Verify</span>
-                        <ArrowUpRight className="w-3.5 h-3.5" />
-                      </a>
-                    )}
+                    <div className="flex items-center gap-3">
+                      {cert.projectPath && (
+                        <Link
+                          to={cert.projectPath}
+                          className="inline-flex items-center gap-1 text-zinc-300 hover:text-white transition-colors"
+                        >
+                          <span>{cert.projectLabel ?? 'View Project'}</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      )}
+                      {cert.verifyUrl && (
+                        <a
+                          href={cert.verifyUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-zinc-300 hover:text-white transition-colors"
+                        >
+                          <span>Verify</span>
+                          <ArrowUpRight className="w-3.5 h-3.5" />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </article>
               </SpotlightCard>
