@@ -180,6 +180,25 @@ export const CERTIFICATIONS: CertificationItem[] = [
     year: 'April 2026',
     iconName: 'award',
   },
+  {
+    eyebrow: 'WEMAKEDEVS × AWS BUILDER CENTER',
+    title: 'Winter Hacks — Bharat Builds Tour',
+    description:
+      'Awarded Certificate of Participation for building a project on AWS during Winter Hacks (Event 03 of the Bharat Builds Tour), an online hackathon by WeMakeDevs in collaboration with AWS Builder Center.',
+    credentialId: 'PFTHNRXTP7',
+    certificateImage: '/certs/wemakedevs-winter-hacks.jpg',
+    year: 'Dec 2026 (17–20 Dec)',
+    iconName: 'cloud',
+  },
+  {
+    eyebrow: 'UNSTOP IGNITERS CLUB × SRM UNIVERSITY-AP',
+    title: 'Coding in Christmas — SRM University-AP',
+    description:
+      'Awarded Certificate of Participation for competing in Coding in Christmas organized by the Unstop Igniters Club at SRM University, Amaravati.',
+    certificateImage: '/certs/coding-in-christmas.png',
+    year: 'Dec 2026 (26–27 Dec)',
+    iconName: 'code',
+  },
 ];
 
 export const ACHIEVEMENTS: AchievementItem[] = [

@@ -105,6 +105,8 @@ Built around a flat, minimal dark monochrome (`#030304`) visual system engineere
 - **Meta Full Stack Developer Specialization (10 Courses)** — `Jun 2026` · Coursera ID: `DAKQR4MR5TOW` ([Verify](https://coursera.org/verify/specialization/DAKQR4MR5TOW))
 - **SmartBridge × APSCHE × Google for Developers — Generative AI (Google Cloud)** — `Jul 2026` (120-hour Virtual Internship) · ID: `VIP-GENAI-2026-0576`
 - **INTI International University — Student Mobility Programme** — `Apr 2026` (12 Jan 2026 – 10 May 2026)
+- **WeMakeDevs × AWS Builder Center — Winter Hacks (Bharat Builds Tour, Event 03)** — `Dec 2026` (17–20 Dec 2026) · ID: `PFTHNRXTP7`
+- **Unstop Igniters Club × SRM University-AP — Coding in Christmas** — `Dec 2026` (26–27 Dec 2026)
 
 ---
 

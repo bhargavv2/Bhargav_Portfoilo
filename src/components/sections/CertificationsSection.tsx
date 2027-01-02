@@ -26,7 +26,7 @@ export function CertificationsSection() {
           gradient
           eyebrow="CREDENTIALS"
           title="Certifications"
-          description="Verified credentials across AWS Cloud Architecture, Meta Full Stack Engineering, SmartBridge Google Cloud GenAI, and INTI Semester Abroad."
+          description="Verified credentials across AWS Cloud Architecture, Meta Full Stack Engineering, SmartBridge Google Cloud GenAI, INTI Semester Abroad, and national hackathons."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
